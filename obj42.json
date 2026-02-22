@@ -1,0 +1,52 @@
+[
+  {
+    "title": "What is the correct syntax to output 'Hello World' in Python?",
+    
+    "answer_1":   "p('Hello World')",
+    "answer_2":   "echo('Hello World')",
+    "answer_3":   "print('Hello World')",
+    "answer_4":   "printf('Hello World')", 
+    "correct_answer": "print('Hello World')"
+  },
+  {
+    "title": "Which HTML element is used for the largest heading?",
+    "answer_1":   "<h6>",
+    "answer_2":   "<heading>",
+    "answer_3":   "<h1>",
+    "answer_4":   "<head>",
+    "correct_answer": "<h1>"
+  },
+  {
+    "title": "How do you create a function in JavaScript?",
+    "answer_1":   "function myFunction()",
+    "answer_2":   "function:myFunction()",
+    "answer_3":   "function = myFunction()",
+    "answer_4":   "create.myFunction()",
+    "correct_answer": "function myFunction()"
+  },
+  {
+    "title": "Which property is used to change the background color in CSS?",
+    "answer_1":   "color",
+    "answer_2":   "bgcolor",
+    "answer_3":   "background-color",
+    "answer_4":   "canvas-color",
+    "correct_answer": "background-color"
+  },
+  {
+    "title": "In SQL, how do you select all columns from a table named 'Persons'?",
+    "answer_1":   "SELECT [all] FROM Persons",
+    "answer_2":   "SELECT * FROM Persons",
+    "answer_3":   "SELECT Persons",
+    "answer_4":   "EXTRACT * FROM Persons",
+    
+    "correct_answer": "SELECT * FROM Persons"
+  },
+  {
+    "title": "Which operator is used to return the remainder of a division in C++?",
+    "answer_1": "%",
+    "answer_2": "/",
+    "answer_3": "MOD",
+    "answer_4": "DIV",
+    "correct_answer" : "%"
+  }
+]

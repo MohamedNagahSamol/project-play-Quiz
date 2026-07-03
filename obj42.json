@@ -1,44 +1,42 @@
 [
   {
     "title": "What is the correct syntax to output 'Hello World' in Python?",
-    
-    "answer_1":   "p('Hello World')",
-    "answer_2":   "echo('Hello World')",
-    "answer_3":   "print('Hello World')",
-    "answer_4":   "printf('Hello World')", 
+    "answer_1": "p('Hello World')",
+    "answer_2": "echo('Hello World')",
+    "answer_3": "print('Hello World')",
+    "answer_4": "printf('Hello World')",
     "correct_answer": "print('Hello World')"
   },
   {
     "title": "Which HTML element is used for the largest heading?",
-    "answer_1":   "<h6>",
-    "answer_2":   "<heading>",
-    "answer_3":   "<h1>",
-    "answer_4":   "<head>",
+    "answer_1": "<h6>",
+    "answer_2": "<heading>",
+    "answer_3": "<h1>",
+    "answer_4": "<head>",
     "correct_answer": "<h1>"
   },
   {
     "title": "How do you create a function in JavaScript?",
-    "answer_1":   "function myFunction()",
-    "answer_2":   "function:myFunction()",
-    "answer_3":   "function = myFunction()",
-    "answer_4":   "create.myFunction()",
+    "answer_1": "function myFunction()",
+    "answer_2": "function:myFunction()",
+    "answer_3": "function = myFunction()",
+    "answer_4": "create.myFunction()",
     "correct_answer": "function myFunction()"
   },
   {
     "title": "Which property is used to change the background color in CSS?",
-    "answer_1":   "color",
-    "answer_2":   "bgcolor",
-    "answer_3":   "background-color",
-    "answer_4":   "canvas-color",
+    "answer_1": "color",
+    "answer_2": "bgcolor",
+    "answer_3": "background-color",
+    "answer_4": "canvas-color",
     "correct_answer": "background-color"
   },
   {
     "title": "In SQL, how do you select all columns from a table named 'Persons'?",
-    "answer_1":   "SELECT [all] FROM Persons",
-    "answer_2":   "SELECT * FROM Persons",
-    "answer_3":   "SELECT Persons",
-    "answer_4":   "EXTRACT * FROM Persons",
-    
+    "answer_1": "SELECT [all] FROM Persons",
+    "answer_2": "SELECT * FROM Persons",
+    "answer_3": "SELECT Persons",
+    "answer_4": "EXTRACT * FROM Persons",
     "correct_answer": "SELECT * FROM Persons"
   },
   {
@@ -47,6 +45,798 @@
     "answer_2": "/",
     "answer_3": "MOD",
     "answer_4": "DIV",
-    "correct_answer" : "%"
+    "correct_answer": "%"
+  },
+  {
+    "title": "What does CSS stand for?",
+    "answer_1": "Computer Style Sheets",
+    "answer_2": "Creative Style Sheets",
+    "answer_3": "Cascading Style Sheets",
+    "answer_4": "Colorful Style Sheets",
+    "correct_answer": "Cascading Style Sheets"
+  },
+  {
+    "title": "In Java, which keyword is used to create a subclass?",
+    "answer_1": "extends",
+    "answer_2": "inherits",
+    "answer_3": "subclass",
+    "answer_4": "implements",
+    "correct_answer": "extends"
+  },
+  {
+    "title": "Which data structure uses LIFO principle?",
+    "answer_1": "Queue",
+    "answer_2": "Stack",
+    "answer_3": "Array",
+    "answer_4": "LinkedList",
+    "correct_answer": "Stack"
+  },
+  {
+    "title": "What is the time complexity of binary search?",
+    "answer_1": "O(n)",
+    "answer_2": "O(log n)",
+    "answer_3": "O(n^2)",
+    "answer_4": "O(1)",
+    "correct_answer": "O(log n)"
+  },
+  {
+    "title": "Which symbol is used for single-line comments in JavaScript?",
+    "answer_1": "<!-- -->",
+    "answer_2": "//",
+    "answer_3": "#",
+    "answer_4": "/* */",
+    "correct_answer": "//"
+  },
+  {
+    "title": "What does API stand for?",
+    "answer_1": "Application Programming Interface",
+    "answer_2": "Application Process Integration",
+    "answer_3": "Automated Program Interface",
+    "answer_4": "Advanced Programming Integration",
+    "correct_answer": "Application Programming Interface"
+  },
+  {
+    "title": "Which CSS property controls text size?",
+    "answer_1": "text-size",
+    "answer_2": "font-style",
+    "answer_3": "font-size",
+    "answer_4": "text-style",
+    "correct_answer": "font-size"
+  },
+  {
+    "title": "What is the correct way to declare a variable in Python?",
+    "answer_1": "var x = 5",
+    "answer_2": "x = 5",
+    "answer_3": "int x = 5",
+    "answer_4": "let x = 5",
+    "correct_answer": "x = 5"
+  },
+  {
+    "title": "Which HTML tag is used to create a hyperlink?",
+    "answer_1": "<link>",
+    "answer_2": "<href>",
+    "answer_3": "<a>",
+    "answer_4": "<nav>",
+    "correct_answer": "<a>"
+  },
+  {
+    "title": "What does JSON stand for?",
+    "answer_1": "JavaScript Object Notation",
+    "answer_2": "JavaScript Online Network",
+    "answer_3": "Java Source Object Node",
+    "answer_4": "JavaScript Oriented Notation",
+    "correct_answer": "JavaScript Object Notation"
+  },
+  {
+    "title": "Which loop executes at least once in most languages?",
+    "answer_1": "for",
+    "answer_2": "while",
+    "answer_3": "do-while",
+    "answer_4": "foreach",
+    "correct_answer": "do-while"
+  },
+  {
+    "title": "What is the full form of SQL?",
+    "answer_1": "Structured Query Language",
+    "answer_2": "Simple Query Language",
+    "answer_3": "Standard Query Language",
+    "answer_4": "Server Query Language",
+    "correct_answer": "Structured Query Language"
+  },
+  {
+    "title": "Which method adds an element to the end of a JavaScript array?",
+    "answer_1": "push()",
+    "answer_2": "pop()",
+    "answer_3": "shift()",
+    "answer_4": "unshift()",
+    "correct_answer": "push()"
+  },
+  {
+    "title": "What is the correct way to write a comment in HTML?",
+    "answer_1": "// comment",
+    "answer_2": "/* comment */",
+    "answer_3": "<!-- comment -->",
+    "answer_4": "# comment",
+    "correct_answer": "<!-- comment -->"
+  },
+  {
+    "title": "Which operator is used for strict equality comparison in JavaScript?",
+    "answer_1": "==",
+    "answer_2": "=",
+    "answer_3": "===",
+    "answer_4": "!==",
+    "correct_answer": "==="
+  },
+  {
+    "title": "What is the primary purpose of Git?",
+    "answer_1": "Compiling code",
+    "answer_2": "Version control",
+    "answer_3": "Database management",
+    "answer_4": "Code formatting",
+    "correct_answer": "Version control"
+  },
+  {
+    "title": "In Python, which keyword defines a function?",
+    "answer_1": "func",
+    "answer_2": "define",
+    "answer_3": "def",
+    "answer_4": "function",
+    "correct_answer": "def"
+  },
+  {
+    "title": "What does DOM stand for?",
+    "answer_1": "Document Object Model",
+    "answer_2": "Data Object Model",
+    "answer_3": "Document Orient Model",
+    "answer_4": "Dynamic Object Management",
+    "correct_answer": "Document Object Model"
+  },
+  {
+    "title": "Which SQL keyword is used to retrieve data?",
+    "answer_1": "GET",
+    "answer_2": "FETCH",
+    "answer_3": "SELECT",
+    "answer_4": "RETRIEVE",
+    "correct_answer": "SELECT"
+  },
+  {
+    "title": "Which of these is NOT a JavaScript data type?",
+    "answer_1": "String",
+    "answer_2": "Number",
+    "answer_3": "Boolean",
+    "answer_4": "Character",
+    "correct_answer": "Character"
+  },
+  {
+    "title": "What is the purpose of the 'alt' attribute in an image tag?",
+    "answer_1": "Alternative text for accessibility",
+    "answer_2": "Image alignment",
+    "answer_3": "Image size",
+    "answer_4": "Image color",
+    "correct_answer": "Alternative text for accessibility"
+  },
+  {
+    "title": "In C, which header is needed for input/output functions?",
+    "answer_1": "<stdio.h>",
+    "answer_2": "<stdlib.h>",
+    "answer_3": "<string.h>",
+    "answer_4": "<math.h>",
+    "correct_answer": "<stdio.h>"
+  },
+  {
+    "title": "What is a constructor in OOP?",
+    "answer_1": "A method that deletes objects",
+    "answer_2": "A method that initializes objects",
+    "answer_3": "A method that copies objects",
+    "answer_4": "A method that compares objects",
+    "correct_answer": "A method that initializes objects"
+  },
+  {
+    "title": "Which HTML element is used for navigation links?",
+    "answer_1": "<navigation>",
+    "answer_2": "<nav>",
+    "answer_3": "<menu>",
+    "answer_4": "<links>",
+    "correct_answer": "<nav>"
+  },
+  {
+    "title": "What is the output of 2 ** 3 in Python?",
+    "answer_1": "5",
+    "answer_2": "6",
+    "answer_3": "8",
+    "answer_4": "9",
+    "correct_answer": "8"
+  },
+  {
+    "title": "Which CSS property makes an element invisible but still takes space?",
+    "answer_1": "display: none",
+    "answer_2": "opacity: 0",
+    "answer_3": "visibility: hidden",
+    "answer_4": "hidden: true",
+    "correct_answer": "visibility: hidden"
+  },
+  {
+    "title": "What is the correct file extension for Java source files?",
+    "answer_1": ".jav",
+    "answer_2": ".js",
+    "answer_3": ".java",
+    "answer_4": ".jvm",
+    "correct_answer": ".java"
+  },
+  {
+    "title": "Which Protocol is used for secure web communication?",
+    "answer_1": "HTTP",
+    "answer_2": "FTP",
+    "answer_3": "HTTPS",
+    "answer_4": "TCP",
+    "correct_answer": "HTTPS"
+  },
+  {
+    "title": "In JavaScript, what does 'typeof' operator return for an array?",
+    "answer_1": "array",
+    "answer_2": "list",
+    "answer_3": "object",
+    "answer_4": "undefined",
+    "correct_answer": "object"
+  },
+  {
+    "title": "Which language runs in a web browser?",
+    "answer_1": "Python",
+    "answer_2": "Java",
+    "answer_3": "JavaScript",
+    "answer_4": "C#",
+    "correct_answer": "JavaScript"
+  },
+  {
+    "title": "What does the 'id' attribute do in HTML?",
+    "answer_1": "Specifies a unique identifier",
+    "answer_2": "Specifies a class name",
+    "answer_3": "Specifies a style",
+    "answer_4": "Specifies a link",
+    "correct_answer": "Specifies a unique identifier"
+  },
+  {
+    "title": "Which command initializes a new Git repository?",
+    "answer_1": "git start",
+    "answer_2": "git init",
+    "answer_3": "git new",
+    "answer_4": "git create",
+    "correct_answer": "git init"
+  },
+  {
+    "title": "What is the purpose of a foreign key in a database?",
+    "answer_1": "To uniquely identify a row",
+    "answer_2": "To link two tables together",
+    "answer_3": "To speed up queries",
+    "answer_4": "To encrypt data",
+    "correct_answer": "To link two tables together"
+  },
+  {
+    "title": "Which tag is used to display an image in HTML?",
+    "answer_1": "<pic>",
+    "answer_2": "<image>",
+    "answer_3": "<img>",
+    "answer_4": "<src>",
+    "correct_answer": "<img>"
+  },
+  {
+    "title": "In Python, what does len() return?",
+    "answer_1": "The total memory size",
+    "answer_2": "The length of a sequence",
+    "answer_3": "The data type",
+    "answer_4": "The index of an element",
+    "correct_answer": "The length of a sequence"
+  },
+  {
+    "title": "What is the default value of the 'position' property in CSS?",
+    "answer_1": "relative",
+    "answer_2": "absolute",
+    "answer_3": "fixed",
+    "answer_4": "static",
+    "correct_answer": "static"
+  },
+  {
+    "title": "Which symbol represents the AND operator in many programming languages?",
+    "answer_1": "||",
+    "answer_2": "&&",
+    "answer_3": "!!",
+    "answer_4": "^^",
+    "correct_answer": "&&"
+  },
+  {
+    "title": "What does CRUD stand for?",
+    "answer_1": "Create, Read, Update, Delete",
+    "answer_2": "Copy, Run, Update, Debug",
+    "answer_3": "Create, Run, Upload, Delete",
+    "answer_4": "Compile, Read, Update, Debug",
+    "correct_answer": "Create, Read, Update, Delete"
+  },
+  {
+    "title": "Which tool is used to manage JavaScript packages?",
+    "answer_1": "pip",
+    "answer_2": "npm",
+    "answer_3": "apt",
+    "answer_4": "brew",
+    "correct_answer": "npm"
+  },
+  {
+    "title": "What is the purpose of a 'for' loop?",
+    "answer_1": "To define a function",
+    "answer_2": "To iterate over a sequence",
+    "answer_3": "To declare a variable",
+    "answer_4": "To handle errors",
+    "correct_answer": "To iterate over a sequence"
+  },
+  {
+    "title": "In React, what is used to manage component state?",
+    "answer_1": "useState",
+    "answer_2": "setState",
+    "answer_3": "this.state",
+    "answer_4": "All of the above",
+    "correct_answer": "All of the above"
+  },
+  {
+    "title": "Which HTTP method is used to send data to a server?",
+    "answer_1": "GET",
+    "answer_2": "POST",
+    "answer_3": "PUT",
+    "answer_4": "DELETE",
+    "correct_answer": "POST"
+  },
+  {
+    "title": "What does the 'this' keyword refer to in JavaScript?",
+    "answer_1": "The current function",
+    "answer_2": "The current object",
+    "answer_3": "The parent object",
+    "answer_4": "The global window",
+    "correct_answer": "The current object"
+  },
+  {
+    "title": "Which data type is NOT supported in JSON?",
+    "answer_1": "String",
+    "answer_2": "Number",
+    "answer_3": "Function",
+    "answer_4": "Boolean",
+    "correct_answer": "Function"
+  },
+  {
+    "title": "What is the purpose of the <head> element in HTML?",
+    "answer_1": "To display content",
+    "answer_2": "To contain metadata",
+    "answer_3": "To create headers",
+    "answer_4": "To add scripts",
+    "correct_answer": "To contain metadata"
+  },
+  {
+    "title": "Which sorting algorithm has the best average time complexity?",
+    "answer_1": "Bubble Sort",
+    "answer_2": "Insertion Sort",
+    "answer_3": "Quick Sort",
+    "answer_4": "Selection Sort",
+    "correct_answer": "Quick Sort"
+  },
+  {
+    "title": "What does CLI stand for?",
+    "answer_1": "Command Line Interface",
+    "answer_2": "Computer Language Interface",
+    "answer_3": "Code Line Input",
+    "answer_4": "Common Language Infrastructure",
+    "correct_answer": "Command Line Interface"
+  },
+  {
+    "title": "Which CSS property creates space inside an element?",
+    "answer_1": "margin",
+    "answer_2": "padding",
+    "answer_3": "border",
+    "answer_4": "spacing",
+    "correct_answer": "padding"
+  },
+  {
+    "title": "What is the output of Boolean(0) in JavaScript?",
+    "answer_1": "true",
+    "answer_2": "false",
+    "answer_3": "0",
+    "answer_4": "undefined",
+    "correct_answer": "false"
+  },
+  {
+    "title": "Which HTML attribute specifies inline styles?",
+    "answer_1": "class",
+    "answer_2": "id",
+    "answer_3": "style",
+    "answer_4": "css",
+    "correct_answer": "style"
+  },
+  {
+    "title": "In Python, what does the 'return' keyword do?",
+    "answer_1": "Exits the program",
+    "answer_2": "Returns a value from a function",
+    "answer_3": "Restarts the loop",
+    "answer_4": "Prints output to console",
+    "correct_answer": "Returns a value from a function"
+  },
+  {
+    "title": "What is a promise in JavaScript?",
+    "answer_1": "A function with side effects",
+    "answer_2": "An object representing async operation",
+    "answer_3": "A type of loop",
+    "answer_4": "A CSS property",
+    "correct_answer": "An object representing async operation"
+  },
+  {
+    "title": "Which database is an example of NoSQL?",
+    "answer_1": "MySQL",
+    "answer_2": "PostgreSQL",
+    "answer_3": "MongoDB",
+    "answer_4": "SQLite",
+    "correct_answer": "MongoDB"
+  },
+  {
+    "title": "What does the '!' operator do in many languages?",
+    "answer_1": "Logical OR",
+    "answer_2": "Logical NOT",
+    "answer_3": "Logical AND",
+    "answer_4": "Bitwise XOR",
+    "correct_answer": "Logical NOT"
+  },
+  {
+    "title": "Which HTML element is used for italic text?",
+    "answer_1": "<italic>",
+    "answer_2": "<i>",
+    "answer_3": "<em>",
+    "answer_4": "Both <i> and <em>",
+    "correct_answer": "Both <i> and <em>"
+  },
+  {
+    "title": "What is the main purpose of a firewall?",
+    "answer_1": "To speed up internet",
+    "answer_2": "To block unauthorized access",
+    "answer_3": "To store passwords",
+    "answer_4": "To compile code",
+    "correct_answer": "To block unauthorized access"
+  },
+  {
+    "title": "In C++, which symbol is used for namespaces?",
+    "answer_1": "::",
+    "answer_2": ":",
+    "answer_3": "->",
+    "answer_4": ".",
+    "correct_answer": "::"
+  },
+  {
+    "title": "What does the 'typeof' keyword return for null in JavaScript?",
+    "answer_1": "null",
+    "answer_2": "undefined",
+    "answer_3": "object",
+    "answer_4": "boolean",
+    "correct_answer": "object"
+  },
+  {
+    "title": "Which protocol is used to send emails?",
+    "answer_1": "HTTP",
+    "answer_2": "FTP",
+    "answer_3": "SMTP",
+    "answer_4": "TCP",
+    "correct_answer": "SMTP"
+  },
+  {
+    "title": "What is the purpose of a primary key in a database?",
+    "answer_1": "To order results",
+    "answer_2": "To uniquely identify each row",
+    "answer_3": "To link tables",
+    "answer_4": "To encrypt data",
+    "correct_answer": "To uniquely identify each row"
+  },
+  {
+    "title": "Which tag is used for an ordered list in HTML?",
+    "answer_1": "<ul>",
+    "answer_2": "<ol>",
+    "answer_3": "<li>",
+    "answer_4": "<list>",
+    "correct_answer": "<ol>"
+  },
+  {
+    "title": "In Python, which library is used for regular expressions?",
+    "answer_1": "regex",
+    "answer_2": "re",
+    "answer_3": "regx",
+    "answer_4": "regexp",
+    "correct_answer": "re"
+  },
+  {
+    "title": "What does 'NaN' stand for in JavaScript?",
+    "answer_1": "Not a Number",
+    "answer_2": "Null and Nothing",
+    "answer_3": "No Assignment Needed",
+    "answer_4": "Negative Number",
+    "correct_answer": "Not a Number"
+  },
+  {
+    "title": "Which attribute is used to open a link in a new tab?",
+    "answer_1": "target='_blank'",
+    "answer_2": "target='_new'",
+    "answer_3": "href='_blank'",
+    "answer_4": "rel='_blank'",
+    "correct_answer": "target='_blank'"
+  },
+  {
+    "title": "What is the time complexity of accessing an array element by index?",
+    "answer_1": "O(n)",
+    "answer_2": "O(log n)",
+    "answer_3": "O(1)",
+    "answer_4": "O(n^2)",
+    "correct_answer": "O(1)"
+  },
+  {
+    "title": "Which language is primarily used for iOS development?",
+    "answer_1": "Java",
+    "answer_2": "Swift",
+    "answer_3": "Kotlin",
+    "answer_4": "Python",
+    "correct_answer": "Swift"
+  },
+  {
+    "title": "Which CSS property creates rounded corners?",
+    "answer_1": "corner-radius",
+    "answer_2": "border-radius",
+    "answer_3": "rounded",
+    "answer_4": "radius",
+    "correct_answer": "border-radius"
+  },
+  {
+    "title": "What is the purpose of 'use strict' in JavaScript?",
+    "answer_1": "To enable strict typing",
+    "answer_2": "To catch common coding errors",
+    "answer_3": "To compile code faster",
+    "answer_4": "To allow variable redeclaration",
+    "correct_answer": "To catch common coding errors"
+  },
+  {
+    "title": "Which type of JOIN returns only matching rows from both tables?",
+    "answer_1": "LEFT JOIN",
+    "answer_2": "RIGHT JOIN",
+    "answer_3": "INNER JOIN",
+    "answer_4": "FULL OUTER JOIN",
+    "correct_answer": "INNER JOIN"
+  },
+  {
+    "title": "In JavaScript, what does 'console.log' do?",
+    "answer_1": "Writes to a file",
+    "answer_2": "Prints to the browser console",
+    "answer_3": "Creates a log file",
+    "answer_4": "Sends data to server",
+    "correct_answer": "Prints to the browser console"
+  },
+  {
+    "title": "Which HTML input type is used for email addresses?",
+    "answer_1": "text",
+    "answer_2": "email",
+    "answer_3": "url",
+    "answer_4": "tel",
+    "correct_answer": "email"
+  },
+  {
+    "title": "What is the purpose of the 'break' statement in a loop?",
+    "answer_1": "To skip current iteration",
+    "answer_2": "To exit the loop",
+    "answer_3": "To restart the loop",
+    "answer_4": "To pause execution",
+    "correct_answer": "To exit the loop"
+  },
+  {
+    "title": "Which command stages all changes in Git?",
+    "answer_1": "git commit -a",
+    "answer_2": "git add .",
+    "answer_3": "git push",
+    "answer_4": "git stage",
+    "correct_answer": "git add ."
+  },
+  {
+    "title": "In OOP, what is encapsulation?",
+    "answer_1": "Combining data and methods",
+    "answer_2": "Hiding internal state",
+    "answer_3": "Inheriting from parent class",
+    "answer_4": "Overriding methods",
+    "correct_answer": "Hiding internal state"
+  },
+  {
+    "title": "Which tag is used to define a table row in HTML?",
+    "answer_1": "<td>",
+    "answer_2": "<tr>",
+    "answer_3": "<th>",
+    "answer_4": "<table>",
+    "correct_answer": "<tr>"
+  },
+  {
+    "title": "Which Python keyword is used to handle exceptions?",
+    "answer_1": "except",
+    "answer_2": "catch",
+    "answer_3": "error",
+    "answer_4": "finally",
+    "correct_answer": "except"
+  },
+  {
+    "title": "What does CSS selector 'div p' mean?",
+    "answer_1": "div with class p",
+    "answer_2": "p inside a div",
+    "answer_3": "div and p together",
+    "answer_4": "div followed by p",
+    "correct_answer": "p inside a div"
+  },
+  {
+    "title": "Which data structure is based on FIFO principle?",
+    "answer_1": "Stack",
+    "answer_2": "Queue",
+    "answer_3": "Tree",
+    "answer_4": "Graph",
+    "correct_answer": "Queue"
+  },
+  {
+    "title": "Which language is used for styling web pages?",
+    "answer_1": "HTML",
+    "answer_2": "CSS",
+    "answer_3": "JavaScript",
+    "answer_4": "PHP",
+    "correct_answer": "CSS"
+  },
+  {
+    "title": "What is the purpose of a 'hash' function?",
+    "answer_1": "To sort data",
+    "answer_2": "To map data to fixed size",
+    "answer_3": "To encrypt data",
+    "answer_4": "To compress data",
+    "correct_answer": "To map data to fixed size"
+  },
+  {
+    "title": "Which attribute is used to define a unique style for an element?",
+    "answer_1": "class",
+    "answer_2": "id",
+    "answer_3": "style",
+    "answer_4": "name",
+    "correct_answer": "id"
+  },
+  {
+    "title": "What does 'localhost' refer to?",
+    "answer_1": "Your own computer",
+    "answer_2": "A remote server",
+    "answer_3": "A DNS server",
+    "answer_4": "A proxy server",
+    "correct_answer": "Your own computer"
+  },
+  {
+    "title": "Which JavaScript method converts JSON to object?",
+    "answer_1": "JSON.stringify()",
+    "answer_2": "JSON.parse()",
+    "answer_3": "JSON.toObject()",
+    "answer_4": "JSON.convert()",
+    "correct_answer": "JSON.parse()"
+  },
+  {
+    "title": "What is an algorithm?",
+    "answer_1": "A programming language",
+    "answer_2": "A step-by-step procedure",
+    "answer_3": "A type of database",
+    "answer_4": "A web framework",
+    "correct_answer": "A step-by-step procedure"
+  },
+  {
+    "title": "In CSS, what does 'flex: 1' do?",
+    "answer_1": "Makes element invisible",
+    "answer_2": "Makes element grow equally",
+    "answer_3": "Fixes element position",
+    "answer_4": "Adds flex direction",
+    "correct_answer": "Makes element grow equally"
+  },
+  {
+    "title": "Which protocol resolves domain names to IP addresses?",
+    "answer_1": "HTTP",
+    "answer_2": "DNS",
+    "answer_3": "DHCP",
+    "answer_4": "FTP",
+    "correct_answer": "DNS"
+  },
+  {
+    "title": "What is 'syntax' in programming?",
+    "answer_1": "Code structure and rules",
+    "answer_2": "The speed of code",
+    "answer_3": "The output of code",
+    "answer_4": "The memory usage",
+    "correct_answer": "Code structure and rules"
+  },
+  {
+    "title": "Which symbol represents the OR operator in many languages?",
+    "answer_1": "&&",
+    "answer_2": "||",
+    "answer_3": "!!",
+    "answer_4": "^^",
+    "correct_answer": "||"
+  },
+  {
+    "title": "What is a 'bug' in programming?",
+    "answer_1": "A feature request",
+    "answer_2": "An error in code",
+    "answer_3": "A type of virus",
+    "answer_4": "A debugging tool",
+    "correct_answer": "An error in code"
+  },
+  {
+    "title": "Which HTML element is used for bold text?",
+    "answer_1": "<bold>",
+    "answer_2": "<b>",
+    "answer_3": "<strong>",
+    "answer_4": "Both <b> and <strong>",
+    "correct_answer": "Both <b> and <strong>"
+  },
+  {
+    "title": "What is a 'variable' in programming?",
+    "answer_1": "A constant value",
+    "answer_2": "A storage location with a name",
+    "answer_3": "A type of function",
+    "answer_4": "A debugging tool",
+    "correct_answer": "A storage location with a name"
+  },
+  {
+    "title": "Which tool is commonly used for debugging JavaScript?",
+    "answer_1": "Chrome DevTools",
+    "answer_2": "Visual Studio",
+    "answer_3": "Notepad",
+    "answer_4": "File Explorer",
+    "correct_answer": "Chrome DevTools"
+  },
+  {
+    "title": "What is the purpose of a 'callback' function?",
+    "answer_1": "To call a function immediately",
+    "answer_2": "To pass as argument to another function",
+    "answer_3": "To create objects",
+    "answer_4": "To define classes",
+    "correct_answer": "To pass as argument to another function"
+  },
+  {
+    "title": "Which CSS unit is relative to the font size of the element?",
+    "answer_1": "px",
+    "answer_2": "rem",
+    "answer_3": "em",
+    "answer_4": "vh",
+    "correct_answer": "em"
+  },
+  {
+    "title": "What is the purpose of 'sudo' in Linux?",
+    "answer_1": "To switch users",
+    "answer_2": "To run commands as root",
+    "answer_3": "To edit files",
+    "answer_4": "To delete files",
+    "correct_answer": "To run commands as root"
+  },
+  {
+    "title": "Which JavaScript method removes the last element from an array?",
+    "answer_1": "push()",
+    "answer_2": "pop()",
+    "answer_3": "shift()",
+    "answer_4": "splice()",
+    "correct_answer": "pop()"
+  },
+  {
+    "title": "What is an IP address?",
+    "answer_1": "A website name",
+    "answer_2": "A unique identifier for devices",
+    "answer_3": "A type of protocol",
+    "answer_4": "A web server",
+    "correct_answer": "A unique identifier for devices"
+  },
+  {
+    "title": "Which symbol is used for comments in Python?",
+    "answer_1": "//",
+    "answer_2": "#",
+    "answer_3": "/* */",
+    "answer_4": "--",
+    "correct_answer": "#"
+  },
+  {
+    "title": "What does 'FTP' stand for?",
+    "answer_1": "File Transfer Protocol",
+    "answer_2": "Fast Transfer Protocol",
+    "answer_3": "File Transmission Process",
+    "answer_4": "Formatted Text Protocol",
+    "correct_answer": "File Transfer Protocol"
   }
 ]

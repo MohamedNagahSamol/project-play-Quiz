@@ -1,295 +1,298 @@
-let count_span = document.querySelector(".quiz-app .count");
-let bullet_spans = document.querySelector(".quiz-app .bullets .spans");
 let con_quiz = document.querySelector(".quiz-area");
 let con_answer = document.querySelector(".answers-area");
-let subment = document.querySelector(".subment-btn");
-let reasult = document.querySelector(".reasult");
-let span_1 = document.querySelector(".txt span");
-let span_2 = document.getElementById("span2");
-let countdowndiv = document.querySelector(".countdown");
-let countdownquizdiv = document.querySelector(".quizcountdown");
+let submit = document.querySelector(".submit-btn");
+let progressBar = document.getElementById("progressBar");
+let progressText = document.getElementById("progressText");
+let scoreDisplay = document.getElementById("scoreDisplay");
 let minutes = document.querySelector(".minutes");
 let seconds = document.querySelector(".seconds");
-let quizminte = document.querySelector('.quizminute')
-let quizseconds = document.querySelector('.quizsecond')
+let quizminte = document.querySelector(".quizminute");
+let quizseconds = document.querySelector(".quizsecond");
+let bullets = document.getElementById("bullets");
+let resultOverlay = document.getElementById("resultOverlay");
+let resultIcon = document.getElementById("resultIcon");
+let resultTitle = document.getElementById("resultTitle");
+let resultScore = document.getElementById("resultScore");
+let correctCount = document.getElementById("correctCount");
+let wrongCount = document.getElementById("wrongCount");
+let accuracyDisplay = document.getElementById("accuracyDisplay");
+let playAgainBtn = document.getElementById("playAgainBtn");
+
 let current_index = 0;
 let right_answers = 0;
-let false_answers = 0;
+let quiz_object = [];
+let shuffled_questions = [];
 let countdowninterval;
 let countdowninterva;
-let countclick =0
-let getquiz = () => {
-  let myre = new XMLHttpRequest();
+let usedIndices = new Set();
+let QUESTIONS_PER_ROUND = 10;
+let perQTime = 20;
 
-  myre.onreadystatechange = () => {
-    if (myre.readyState === 4 && myre.status === 200) {
-      let quiz_object = JSON.parse(myre.responseText);
-      let totalsecands = 120;
-      creatbullets(quiz_object.length);
-
-      add_date(quiz_object[current_index], quiz_object.length);
-
-      countdown(totalsecands, quiz_object.length);
-      countdownquiz((totalsecands/quiz_object.length), quiz_object.length);
-        subment.onclick = () => {
-       
-        let right_answer = quiz_object[current_index].correct_answer;
-       // console.log(right_answer)
-        checAnswer(right_answer, quiz_object.length);
-         clearInterval(countdowninterva)
-        countdownquiz((totalsecands/quiz_object.length), quiz_object.length);  
-        current_index++;
-    
-        
-        con_quiz.innerHTML = "";
-        con_answer.innerHTML = "";
-        
-        if (current_index === quiz_object.length) {
-          // console.log(current_index)
-          clearInterval(countdowninterva)
-        // countdownquiz(0,current_index)
-          endgame();
-          $(function () {
-            subment.remove()
-            $(".reasult").slideDown(1000, () => {
-              $(".yes").click(function (e) {
-                e.preventDefault();
-                $(".reasult").slideUp(1000);
-                location.reload();
-              });
-            });
-          });
-        } else {
-          add_date(quiz_object[current_index], quiz_object.length);
-          
-        }
-      };
+function shuffle(arr) {
+    let a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+        let j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
     }
-  };
-  myre.open("GET", "obj42.json", true);
-  myre.send();
+    return a;
+}
+
+function shuffleAnswers(question) {
+    let answers = [];
+    for (let i = 1; i <= 4; i++) {
+        answers.push(question["answer_" + i]);
+    }
+    let correct = question.correct_answer;
+    let shuffled = shuffle(answers);
+    return { shuffled, correct };
+}
+
+function advanceToNext() {
+    current_index++;
+    con_quiz.innerHTML = "";
+    con_answer.innerHTML = "";
+    updateScore();
+    updateProgress();
+
+    if (current_index === QUESTIONS_PER_ROUND) {
+        clearInterval(countdowninterval);
+        showResult();
+    } else {
+        countdownquiz(perQTime, QUESTIONS_PER_ROUND);
+        add_date(shuffled_questions[current_index], QUESTIONS_PER_ROUND);
+    }
+}
+
+let getquiz = () => {
+    let myre = new XMLHttpRequest();
+    myre.onreadystatechange = () => {
+        if (myre.readyState === 4 && myre.status === 200) {
+            quiz_object = JSON.parse(myre.responseText);
+            startQuiz();
+        }
+    };
+    myre.open("GET", "obj42.json", true);
+    myre.send();
 };
-getquiz();
+
+function pickQuestions() {
+    if (usedIndices.size >= quiz_object.length) {
+        usedIndices.clear();
+    }
+    let available = [];
+    for (let i = 0; i < quiz_object.length; i++) {
+        if (!usedIndices.has(i)) {
+            available.push(i);
+        }
+    }
+    let picked = shuffle(available).slice(0, QUESTIONS_PER_ROUND);
+    picked.forEach(i => usedIndices.add(i));
+    return picked.map(i => quiz_object[i]);
+}
+
+function startQuiz() {
+    let roundQuestions = pickQuestions();
+    shuffled_questions = shuffle(roundQuestions);
+    current_index = 0;
+    right_answers = 0;
+
+    let totalsecands = QUESTIONS_PER_ROUND * perQTime;
+    creatbullets(QUESTIONS_PER_ROUND);
+    updateScore();
+    updateProgress();
+    add_date(shuffled_questions[current_index], QUESTIONS_PER_ROUND);
+    countdown(totalsecands, QUESTIONS_PER_ROUND);
+    countdownquiz(perQTime, QUESTIONS_PER_ROUND);
+
+    submit.onclick = () => {
+        let answers = document.getElementsByName("questions");
+        let theChooseAnswer;
+        for (let i = 0; i < answers.length; i++) {
+            if (answers[i].checked) {
+                theChooseAnswer = answers[i].dataset.answer;
+            }
+        }
+
+        if (!theChooseAnswer) {
+            alert("Please select an answer!");
+            return;
+        }
+
+        let right_answer = shuffled_questions[current_index].correct_answer;
+
+        if (theChooseAnswer === right_answer) {
+            right_answers++;
+            handelbullets(1);
+        } else {
+            handelbullets(2);
+        }
+
+        clearInterval(countdowninterva);
+        advanceToNext();
+    };
+}
+
+function updateScore() {
+    scoreDisplay.innerText = right_answers + " / " + current_index;
+}
+
+function updateProgress() {
+    let total = shuffled_questions.length;
+    let pct = total > 0 ? (current_index / total) * 100 : 0;
+    progressBar.style.width = pct + "%";
+    progressText.innerText = current_index + " / " + total;
+}
 
 let creatbullets = (num) => {
-  let temp = "";
-  count_span.innerHTML = "<span>Quiz Count :" + num + "</span>";
-  for (let i = 0; i < num; i++) {
-    if (i === 0) {
-      temp += "<span>" + (i + 1) + "</span>";
-    } else {
-      temp += "<span>" + (i + 1) + "</span>";
+    let temp = "";
+    for (let i = 0; i < num; i++) {
+        temp += "<span></span>";
     }
-  }
-  bullet_spans.innerHTML = temp;
+    bullets.innerHTML = temp;
 };
 
 let add_date = (obj, count) => {
-  //create quiz
-  let quiz_title = document.createElement("h2");
+    let quiz_title = document.createElement("h2");
+    let quiz_txt = document.createTextNode(obj.title);
+    quiz_title.appendChild(quiz_txt);
+    con_quiz.appendChild(quiz_title);
 
-  let quiz_txt = document.createTextNode(obj.title);
+    let { shuffled, correct } = shuffleAnswers(obj);
 
-  quiz_title.appendChild(quiz_txt);
-  con_quiz.appendChild(quiz_title);
+    for (let i = 0; i < 4; i++) {
+        let div_anwser = document.createElement("div");
+        div_anwser.className = "answer";
 
-  //create anwesr
+        let input = document.createElement("input");
+        input.type = "radio";
+        input.name = "questions";
+        input.id = "answer_" + i;
+        input.dataset.answer = shuffled[i];
+        let label = document.createElement("label");
+        label.htmlFor = "answer_" + i;
+        label.innerText = shuffled[i];
 
-  for (let i = 1; i <= 4; i++) {
-    let div_anwser = document.createElement("div");
-    div_anwser.className = "answer";
-
-    let input = document.createElement("input");
-    input.type = "radio";
-    input.name = "questions";
-    input.id = "answer_" + i;
-    input.dataset.answer = obj["answer_" + i];
-    let label = document.createElement("label");
-    label.htmlFor = "answer_" + i;
-    label.innerText = obj["answer_" + i];
-
-    con_answer.appendChild(div_anwser);
-    div_anwser.appendChild(input);
-    div_anwser.appendChild(label);
-  }
-};
-let checAnswer = (Answer, count) => {
-  //console.log(count)
-  //console.log(Answer)
-
-  let answers = document.getElementsByName("questions");
-  let theChooseAnswer;
-
-  for (let i = 0; i < 4; i++) {
-    if (answers[i].checked) {
-      theChooseAnswer = answers[i].dataset.answer;
+        con_answer.appendChild(div_anwser);
+        div_anwser.appendChild(input);
+        div_anwser.appendChild(label);
     }
-  }
-  if (theChooseAnswer === Answer) {
-    right_answers++;
-    handelbullets(1);
-  } else {
-    false_answers++;
-    handelbullets(2);
-  }
-  //console.log(theChooseAnswer)
 };
+
 let handelbullets = (where) => {
-  let bulletspan = document.querySelectorAll(".spans span");
-  let arr_span = Array.from(bulletspan);
-  arr_span.forEach((span, index) => {
-    if (current_index === index) {
-      if (where === 1) {
-        span.className = "on";
-      } else {
-        span.className = "in";
-      }
+    let bulletspan = document.querySelectorAll(".bullets span");
+    let arr_span = Array.from(bulletspan);
+    let idx = current_index;
+    if (idx < arr_span.length) {
+        if (where === 1) {
+            arr_span[idx].className = "on";
+        } else {
+            arr_span[idx].className = "in";
+        }
     }
-  });
 };
 
-let  countdownquiz = (duration,count)=>{
- if (current_index < count) {
+let countdownquiz = (duration, count) => {
+    if (current_index >= count) return;
+    clearInterval(countdowninterva);
+
     let min, sec;
+    min = Math.floor(duration / 60);
+    sec = duration % 60;
 
-          min = parseInt(duration / 60);
-      sec = parseInt(duration % 60);
-
-      if (sec < 10) {
-        quizseconds.innerText = "0" + sec;
-      } else {
-        quizseconds.innerText = sec;
-      }
-      if (min < 10) {
-        quizminte.innerText = "0" + min;
-      } else {
-        quizminte.innerText = min;
-      }
-      duration--;
+    quizseconds.innerText = String(sec).padStart(2, "0");
+    quizminte.innerText = String(min).padStart(2, "0");
+    duration--;
 
     countdowninterva = setInterval(() => {
-      min = parseInt(duration / 60);
-      sec = parseInt(duration % 60);
+        min = Math.floor(duration / 60);
+        sec = duration % 60;
 
-      if (sec < 10) {
-        quizseconds.innerText = "0" + sec;
-      } else {
-        quizseconds.innerText = sec;
-      }
-      if (min < 10) {
-        quizminte.innerText = "0" + min;
-      } else {
-        quizminte.innerText = min;
-      }
-      duration--;
+        quizseconds.innerText = String(sec).padStart(2, "0");
+        quizminte.innerText = String(min).padStart(2, "0");
 
-      //   countdowndiv.innerHTML = min + ":" + sec;
-      if (duration < 0) {
-       // subment.click()
-        // console.log(current_index)
-        clearInterval(countdowninterva)
-       
-        subment.click()
-        
-      }
+        if (duration < 10) {
+            quizseconds.parentElement.parentElement.classList.add("warning");
+        } else {
+            quizseconds.parentElement.parentElement.classList.remove("warning");
+        }
+
+        duration--;
+
+        if (duration < 0) {
+            clearInterval(countdowninterva);
+            handelbullets(2);
+            advanceToNext();
+        }
     }, 1000);
-  }
-}
+};
+
 let countdown = (duration, count) => {
-  if (current_index < count) {
+    if (current_index >= count) return;
+
     let min, sec;
+    min = Math.floor(duration / 60);
+    sec = duration % 60;
 
-      min = parseInt(duration / 60);
-      sec = parseInt(duration % 60);
-
-      if (sec < 10) {
-        seconds.innerText = "0" + sec;
-      } else {
-        seconds.innerText = sec;
-      }
-      if (min < 10) {
-        minutes.innerText = "0" + min;
-      } else {
-        minutes.innerText = min;
-      }
-      duration--;
+    seconds.innerText = String(sec).padStart(2, "0");
+    minutes.innerText = String(min).padStart(2, "0");
+    duration--;
 
     countdowninterval = setInterval(() => {
-      min = parseInt(duration / 60);
-      sec = parseInt(duration % 60);
+        min = Math.floor(duration / 60);
+        sec = duration % 60;
 
-      if (sec < 10) {
-        seconds.innerText = "0" + sec;
-      } else {
-        seconds.innerText = sec;
-      }
-      if (min < 10) {
-        minutes.innerText = "0" + min;
-      } else {
-        minutes.innerText = min;
-      }
-      duration--;
+        seconds.innerText = String(sec).padStart(2, "0");
+        minutes.innerText = String(min).padStart(2, "0");
 
-      //   countdowndiv.innerHTML = min + ":" + sec;
-      if (duration < 0) {
-        con_quiz.innerHTML = "";
-        con_answer.innerHTML = "";
+        if (duration < 30) {
+            seconds.parentElement.parentElement.classList.add("warning");
+        }
 
-        // console.log(current_index)
-        endgame();
-        $(function () {
-          $(".reasult").slideDown(1000, () => {
-            $(".yes").click(function (e) {
-              e.preventDefault();
-              $(".reasult").slideUp(1000);
-              location.reload();
-            });
-          });
-        });
-        clearInterval(countdowninterval);
-        
-      }
+        duration--;
+
+        if (duration < 0) {
+            con_quiz.innerHTML = "";
+            con_answer.innerHTML = "";
+            clearInterval(countdowninterva);
+            clearInterval(countdowninterval);
+            showResult();
+        }
     }, 1000);
-  }
-};
-let f = (count) => {};
-
-let endgame = () => {
-  if (right_answers == current_index) {
-    span_1.className = "perfect";
-    span_1.innerText = " Perfect, ";
-    span_2.innerText =
-      "You answered " +
-      right_answers +
-      " from " +
-      current_index +
-      ",Do You wont Play Again";
-  } else if (
-    right_answers < current_index &&
-    right_answers >= current_index / 2
-  ) {
-    span_1.className = "good";
-    span_1.innerText = " Good, ";
-    span_2.innerText =
-      "You answered " +
-      right_answers +
-      " from " +
-      current_index +
-      ",Do You wont Play Again";
-  } else {
-    span_1.className = "bad";
-    span_1.innerText = " Bad, ";
-    span_2.innerText =
-      "You answered " +
-      right_answers +
-      " from " +
-      current_index +
-      ",Do You wont Play Again";
-  }
 };
 
-// let fac =1;
-// for(let i=1 ; i<330;i++){
-//     fac *=i;
-//     console.log(fac)
-// }
+function showResult() {
+    let total = shuffled_questions.length;
+    let wrong = total - right_answers;
+    let pct = total > 0 ? Math.round((right_answers / total) * 100) : 0;
+
+    if (right_answers === total) {
+        resultIcon.innerHTML = "&#9733;";
+        resultTitle.innerText = "Perfect!";
+        resultTitle.style.color = "#f59e0b";
+    } else if (right_answers >= total / 2) {
+        resultIcon.innerHTML = "&#9733;";
+        resultTitle.innerText = "Good Job!";
+        resultTitle.style.color = "#10b981";
+    } else {
+        resultIcon.innerHTML = "&#9733;";
+        resultTitle.innerText = "Keep Trying!";
+        resultTitle.style.color = "#ef4444";
+    }
+
+    resultScore.innerText = "You answered " + right_answers + " / " + total + " correctly";
+    correctCount.innerText = right_answers;
+    wrongCount.innerText = wrong;
+    accuracyDisplay.innerText = pct + "%";
+    resultOverlay.classList.add("active");
+}
+
+playAgainBtn.onclick = () => {
+    resultOverlay.classList.remove("active");
+    con_quiz.innerHTML = "";
+    con_answer.innerHTML = "";
+    clearInterval(countdowninterval);
+    clearInterval(countdowninterva);
+    startQuiz();
+};
+
+getquiz();

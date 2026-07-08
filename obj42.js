@@ -4,6 +4,7 @@ let submit = document.querySelector(".submit-btn");
 let progressBar = document.getElementById("progressBar");
 let progressText = document.getElementById("progressText");
 let scoreDisplay = document.getElementById("scoreDisplay");
+let categoryLabel = document.getElementById("categoryLabel");
 let minutes = document.querySelector(".minutes");
 let seconds = document.querySelector(".seconds");
 let quizminte = document.querySelector(".quizminute");
@@ -17,6 +18,16 @@ let correctCount = document.getElementById("correctCount");
 let wrongCount = document.getElementById("wrongCount");
 let accuracyDisplay = document.getElementById("accuracyDisplay");
 let playAgainBtn = document.getElementById("playAgainBtn");
+let backBtn = document.getElementById("backBtn");
+let categoryScreen = document.getElementById("categoryScreen");
+let quizScreen = document.getElementById("quizScreen");
+let categoryGrid = document.getElementById("categoryGrid");
+let readyScreen = document.getElementById("readyScreen");
+let readyIcon = document.getElementById("readyIcon");
+let readyTitle = document.getElementById("readyTitle");
+let readyDesc = document.getElementById("readyDesc");
+let startBtn = document.getElementById("startBtn");
+let readyBackBtn = document.getElementById("readyBackBtn");
 
 let current_index = 0;
 let right_answers = 0;
@@ -27,6 +38,18 @@ let countdowninterva;
 let usedIndices = new Set();
 let QUESTIONS_PER_ROUND = 10;
 let perQTime = 20;
+let currentCategory = "";
+
+let categories = [
+    { id: "q_programming.json", name: "Programming", icon: "💻", count: 105 },
+    { id: "q_math.json", name: "رياضيات", icon: "🔢", count: 100 },
+    { id: "q_science.json", name: "علوم", icon: "🔬", count: 102 },
+    { id: "q_history.json", name: "تاريخ", icon: "📜", count: 100 },
+    { id: "q_english.json", name: "English", icon: "📝", count: 100 },
+    { id: "q_general.json", name: "ثقافة عامة", icon: "🌍", count: 107 },
+    { id: "q_deen.json", name: "دين", icon: "🕌", count: 100 },
+    { id: "q_sports.json", name: "رياضة", icon: "⚽", count: 100 }
+];
 
 function shuffle(arr) {
     let a = [...arr];
@@ -62,18 +85,6 @@ function advanceToNext() {
         add_date(shuffled_questions[current_index], QUESTIONS_PER_ROUND);
     }
 }
-
-let getquiz = () => {
-    let myre = new XMLHttpRequest();
-    myre.onreadystatechange = () => {
-        if (myre.readyState === 4 && myre.status === 200) {
-            quiz_object = JSON.parse(myre.responseText);
-            startQuiz();
-        }
-    };
-    myre.open("GET", "obj42.json", true);
-    myre.send();
-};
 
 function pickQuestions() {
     if (usedIndices.size >= quiz_object.length) {
@@ -130,6 +141,11 @@ function startQuiz() {
         clearInterval(countdowninterva);
         advanceToNext();
     };
+
+    categoryLabel.innerText = currentCategory;
+    categoryScreen.style.display = "none";
+    readyScreen.style.display = "none";
+    quizScreen.style.display = "block";
 }
 
 function updateScore() {
@@ -286,13 +302,75 @@ function showResult() {
     resultOverlay.classList.add("active");
 }
 
+function showCategoryScreen() {
+    resultOverlay.classList.remove("active");
+    clearInterval(countdowninterval);
+    clearInterval(countdowninterva);
+    con_quiz.innerHTML = "";
+    con_answer.innerHTML = "";
+    categories.sort((a, b) => a.name.localeCompare(b.name, 'ar'));
+    categoryGrid.innerHTML = categories.map(cat => `
+        <div class="category-card" data-id="${cat.id}" tabindex="0" role="button">
+            <div class="card-icon">${cat.icon}</div>
+            <div class="card-title">${cat.name}</div>
+            <div class="card-count">${cat.count} questions</div>
+        </div>
+    `).join("");
+
+    categoryGrid.querySelectorAll(".category-card").forEach(card => {
+        card.addEventListener("click", () => loadCategory(card.dataset.id));
+        card.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                loadCategory(card.dataset.id);
+            }
+        });
+    });
+
+    categoryScreen.style.display = "block";
+    quizScreen.style.display = "none";
+    readyScreen.style.display = "none";
+}
+
+function loadCategory(file) {
+    let cat = categories.find(c => c.id === file);
+    if (!cat) return;
+    currentCategory = cat.name;
+    usedIndices.clear();
+
+    let xhr = new XMLHttpRequest();
+    xhr.onreadystatechange = () => {
+        if (xhr.readyState === 4 && xhr.status === 200) {
+            quiz_object = JSON.parse(xhr.responseText);
+            readyIcon.innerText = cat.icon;
+            readyTitle.innerText = cat.name;
+            readyDesc.innerText = quiz_object.length + " questions available";
+            categoryScreen.style.display = "none";
+            quizScreen.style.display = "none";
+            readyScreen.style.display = "block";
+        }
+    };
+    xhr.open("GET", file, true);
+    xhr.send();
+}
+
+startBtn.onclick = () => {
+    readyScreen.style.display = "none";
+    startQuiz();
+};
+
+readyBackBtn.onclick = showCategoryScreen;
+
 playAgainBtn.onclick = () => {
     resultOverlay.classList.remove("active");
     con_quiz.innerHTML = "";
     con_answer.innerHTML = "";
     clearInterval(countdowninterval);
     clearInterval(countdowninterva);
-    startQuiz();
+    usedIndices.clear();
+    showCategoryScreen();
 };
 
-getquiz();
+backBtn.onclick = showCategoryScreen;
+
+showCategoryScreen();

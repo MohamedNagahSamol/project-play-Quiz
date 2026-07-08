@@ -1,0 +1,802 @@
+[
+  {
+    "title": "ما قيمة 7 × 8؟",
+    "answer_1": "48",
+    "answer_2": "56",
+    "answer_3": "64",
+    "answer_4": "54",
+    "correct_answer": "56"
+  },
+  {
+    "title": "ما هو الجذر التربيعي للرقم 144؟",
+    "answer_1": "11",
+    "answer_2": "12",
+    "answer_3": "13",
+    "answer_4": "14",
+    "correct_answer": "12"
+  },
+  {
+    "title": "كم زاوية في المثلث؟",
+    "answer_1": "2",
+    "answer_2": "3",
+    "answer_3": "4",
+    "answer_4": "6",
+    "correct_answer": "3"
+  },
+  {
+    "title": "ما هو ناتج 15% من 200؟",
+    "answer_1": "15",
+    "answer_2": "20",
+    "answer_3": "30",
+    "answer_4": "25",
+    "correct_answer": "30"
+  },
+  {
+    "title": "ما محيط مربع طول ضلعه 5 سم؟",
+    "answer_1": "15 سم",
+    "answer_2": "20 سم",
+    "answer_3": "25 سم",
+    "answer_4": "10 سم",
+    "correct_answer": "20 سم"
+  },
+  {
+    "title": "ما هو العدد الأولي من بين الأعداد التالية؟",
+    "answer_1": "15",
+    "answer_2": "21",
+    "answer_3": "17",
+    "answer_4": "27",
+    "correct_answer": "17"
+  },
+  {
+    "title": "كم يساوي π (باي) تقريباً؟",
+    "answer_1": "2.14",
+    "answer_2": "3.14",
+    "answer_3": "4.14",
+    "answer_4": "3.41",
+    "correct_answer": "3.14"
+  },
+  {
+    "title": "ما مساحة مثلث قاعدته 10 سم وارتفاعه 8 سم؟",
+    "answer_1": "40 سم²",
+    "answer_2": "80 سم²",
+    "answer_3": "20 سم²",
+    "answer_4": "60 سم²",
+    "correct_answer": "40 سم²"
+  },
+  {
+    "title": "كم يساوي 2^5 (2 أس 5)؟",
+    "answer_1": "16",
+    "answer_2": "64",
+    "answer_3": "32",
+    "answer_4": "128",
+    "correct_answer": "32"
+  },
+  {
+    "title": "ما هو أكبر عدد في مجموعة الأعداد الحقيقية؟",
+    "answer_1": "مليار",
+    "answer_2": "ما لا نهاية",
+    "answer_3": "غوغل",
+    "answer_4": "لا يوجد أكبر عدد",
+    "correct_answer": "لا يوجد أكبر عدد"
+  },
+  {
+    "title": "كم عدد أضلاع المكعب؟",
+    "answer_1": "6",
+    "answer_2": "8",
+    "answer_3": "12",
+    "answer_4": "10",
+    "correct_answer": "12"
+  },
+  {
+    "title": "إذا كان س + 5 = 12، فما قيمة س؟",
+    "answer_1": "5",
+    "answer_2": "6",
+    "answer_3": "7",
+    "answer_4": "8",
+    "correct_answer": "7"
+  },
+  {
+    "title": "ما هو الوسط الحسابي للأعداد 2, 4, 6, 8؟",
+    "answer_1": "4",
+    "answer_2": "5",
+    "answer_3": "6",
+    "answer_4": "7",
+    "correct_answer": "5"
+  },
+  {
+    "title": "كم يساوي 0.5 + 0.25؟",
+    "answer_1": "0.75",
+    "answer_2": "0.65",
+    "answer_3": "0.85",
+    "answer_4": "0.70",
+    "correct_answer": "0.75"
+  },
+  {
+    "title": "ما هو حاصل ضرب (س+2)(س+3)؟",
+    "answer_1": "س²+5س+6",
+    "answer_2": "س²+6س+5",
+    "answer_3": "س²+5س+5",
+    "answer_4": "س²+6س+6",
+    "correct_answer": "س²+5س+6"
+  },
+  {
+    "title": "ما اسم المضلع ذي الـ 6 أضلاع؟",
+    "answer_1": "خماسي",
+    "answer_2": "سداسي",
+    "answer_3": "سباعي",
+    "answer_4": "ثماني",
+    "correct_answer": "سداسي"
+  },
+  {
+    "title": "كم يساوي 1/2 + 1/3؟",
+    "answer_1": "2/5",
+    "answer_2": "5/6",
+    "answer_3": "3/5",
+    "answer_4": "1/6",
+    "correct_answer": "5/6"
+  },
+  {
+    "title": "ما هو القاسم المشترك الأكبر للعددين 12 و 18؟",
+    "answer_1": "2",
+    "answer_2": "3",
+    "answer_3": "6",
+    "answer_4": "9",
+    "correct_answer": "6"
+  },
+  {
+    "title": "كم يساوي 25% من 80؟",
+    "answer_1": "15",
+    "answer_2": "20",
+    "answer_3": "25",
+    "answer_4": "30",
+    "correct_answer": "20"
+  },
+  {
+    "title": "ما هو العدد التالي في المتتابعة: 2, 6, 18, 54, ...؟",
+    "answer_1": "108",
+    "answer_2": "162",
+    "answer_3": "216",
+    "answer_4": "128",
+    "correct_answer": "162"
+  },
+  {
+    "title": "ما قيمة 13 × 13؟",
+    "answer_1": "149",
+    "answer_2": "169",
+    "answer_3": "179",
+    "answer_4": "159",
+    "correct_answer": "169"
+  },
+  {
+    "title": "ما الجذر التربيعي للعدد 169؟",
+    "answer_1": "11",
+    "answer_2": "12",
+    "answer_3": "13",
+    "answer_4": "14",
+    "correct_answer": "13"
+  },
+  {
+    "title": "ما مساحة دائرة نصف قطرها 7 سم (باستخدام π ≈ 22/7)؟",
+    "answer_1": "144 سم²",
+    "answer_2": "164 سم²",
+    "answer_3": "154 سم²",
+    "answer_4": "174 سم²",
+    "correct_answer": "154 سم²"
+  },
+  {
+    "title": "ما قيمة 3^4 (3 أس 4)؟",
+    "answer_1": "27",
+    "answer_2": "81",
+    "answer_3": "243",
+    "answer_4": "9",
+    "correct_answer": "81"
+  },
+  {
+    "title": "ما المضاعف المشترك الأصغر للعددين 6 و 8؟",
+    "answer_1": "12",
+    "answer_2": "24",
+    "answer_3": "48",
+    "answer_4": "16",
+    "correct_answer": "24"
+  },
+  {
+    "title": "ما قيمة sin(30°)؟",
+    "answer_1": "1/2",
+    "answer_2": "1",
+    "answer_3": "√3/2",
+    "answer_4": "0",
+    "correct_answer": "1/2"
+  },
+  {
+    "title": "ما قيمة cos(60°)؟",
+    "answer_1": "0",
+    "answer_2": "1/2",
+    "answer_3": "1",
+    "answer_4": "√3/2",
+    "correct_answer": "1/2"
+  },
+  {
+    "title": "ما قيمة tan(45°)؟",
+    "answer_1": "0",
+    "answer_2": "1/2",
+    "answer_3": "1",
+    "answer_4": "∞",
+    "correct_answer": "1"
+  },
+  {
+    "title": "ما ناتج 0.2 × 0.3؟",
+    "answer_1": "0.6",
+    "answer_2": "0.06",
+    "answer_3": "0.006",
+    "answer_4": "6",
+    "correct_answer": "0.06"
+  },
+  {
+    "title": "ما قيمة 20% من 250؟",
+    "answer_1": "25",
+    "answer_2": "50",
+    "answer_3": "75",
+    "answer_4": "100",
+    "correct_answer": "50"
+  },
+  {
+    "title": "ما حجم مكعب طول ضلعه 3 سم؟",
+    "answer_1": "9 سم³",
+    "answer_2": "27 سم³",
+    "answer_3": "18 سم³",
+    "answer_4": "36 سم³",
+    "correct_answer": "27 سم³"
+  },
+  {
+    "title": "ما ناتج 2/5 + 1/5؟",
+    "answer_1": "1/5",
+    "answer_2": "2/5",
+    "answer_3": "3/5",
+    "answer_4": "4/5",
+    "correct_answer": "3/5"
+  },
+  {
+    "title": "ما قيمة tan(60°)؟",
+    "answer_1": "1/√3",
+    "answer_2": "√3",
+    "answer_3": "1",
+    "answer_4": "0",
+    "correct_answer": "√3"
+  },
+  {
+    "title": "ما ناتج 111 + 222 + 333؟",
+    "answer_1": "555",
+    "answer_2": "666",
+    "answer_3": "777",
+    "answer_4": "888",
+    "correct_answer": "666"
+  },
+  {
+    "title": "ما ناتج 1000 - 1؟",
+    "answer_1": "899",
+    "answer_2": "990",
+    "answer_3": "999",
+    "answer_4": "1001",
+    "correct_answer": "999"
+  },
+  {
+    "title": "إذا كان 2س + 3 = 11، فما قيمة س؟",
+    "answer_1": "3",
+    "answer_2": "4",
+    "answer_3": "5",
+    "answer_4": "6",
+    "correct_answer": "4"
+  },
+  {
+    "title": "إذا كان س/4 = 5، فما قيمة س؟",
+    "answer_1": "9",
+    "answer_2": "15",
+    "answer_3": "20",
+    "answer_4": "25",
+    "correct_answer": "20"
+  },
+  {
+    "title": "ما قيمة 0! (صفر عاملي)؟",
+    "answer_1": "0",
+    "answer_2": "1",
+    "answer_3": "غير معرف",
+    "answer_4": "∞",
+    "correct_answer": "1"
+  },
+  {
+    "title": "ما مساحة مستطيل طوله 12 سم وعرضه 5 سم؟",
+    "answer_1": "36 سم²",
+    "answer_2": "48 سم²",
+    "answer_3": "60 سم²",
+    "answer_4": "72 سم²",
+    "correct_answer": "60 سم²"
+  },
+  {
+    "title": "ما محيط دائرة نصف قطرها 14 سم (باستخدام π ≈ 22/7)؟",
+    "answer_1": "66 سم",
+    "answer_2": "88 سم",
+    "answer_3": "77 سم",
+    "answer_4": "44 سم",
+    "correct_answer": "88 سم"
+  },
+  {
+    "title": "كم عدد أضلاع المربع؟",
+    "answer_1": "3",
+    "answer_2": "4",
+    "answer_3": "5",
+    "answer_4": "6",
+    "correct_answer": "4"
+  },
+  {
+    "title": "ما ناتج 1/4 + 1/4؟",
+    "answer_1": "1/4",
+    "answer_2": "1/2",
+    "answer_3": "3/4",
+    "answer_4": "1",
+    "correct_answer": "1/2"
+  },
+  {
+    "title": "ما ناتج 1 - 1/3؟",
+    "answer_1": "1/3",
+    "answer_2": "2/3",
+    "answer_3": "1/2",
+    "answer_4": "3/4",
+    "correct_answer": "2/3"
+  },
+  {
+    "title": "ما ناتج 25 × 25؟",
+    "answer_1": "525",
+    "answer_2": "575",
+    "answer_3": "625",
+    "answer_4": "675",
+    "correct_answer": "625"
+  },
+  {
+    "title": "ما ناتج 99 + 99؟",
+    "answer_1": "188",
+    "answer_2": "198",
+    "answer_3": "208",
+    "answer_4": "178",
+    "correct_answer": "198"
+  },
+  {
+    "title": "ما قيمة sin(90°)؟",
+    "answer_1": "0",
+    "answer_2": "1/2",
+    "answer_3": "1",
+    "answer_4": "√2/2",
+    "correct_answer": "1"
+  },
+  {
+    "title": "ما قيمة cos(0°)؟",
+    "answer_1": "0",
+    "answer_2": "1/2",
+    "answer_3": "1",
+    "answer_4": "-1",
+    "correct_answer": "1"
+  },
+  {
+    "title": "ما قيمة sin(45°)؟",
+    "answer_1": "1/2",
+    "answer_2": "√3/2",
+    "answer_3": "√2/2",
+    "answer_4": "1",
+    "correct_answer": "√2/2"
+  },
+  {
+    "title": "ما قيمة cos(45°)؟",
+    "answer_1": "√2/2",
+    "answer_2": "1/2",
+    "answer_3": "√3/2",
+    "answer_4": "0",
+    "correct_answer": "√2/2"
+  },
+  {
+    "title": "ما قيمة sin²θ + cos²θ لأي زاوية θ؟",
+    "answer_1": "0",
+    "answer_2": "1",
+    "answer_3": "2",
+    "answer_4": "1/2",
+    "correct_answer": "1"
+  },
+  {
+    "title": "ما قيمة tan(30°)؟",
+    "answer_1": "√3",
+    "answer_2": "1/√3",
+    "answer_3": "1",
+    "answer_4": "0",
+    "correct_answer": "1/√3"
+  },
+  {
+    "title": "ما الوسيط للأعداد 3, 5, 9, 11, 15؟",
+    "answer_1": "5",
+    "answer_2": "7",
+    "answer_3": "9",
+    "answer_4": "11",
+    "correct_answer": "9"
+  },
+  {
+    "title": "ما المنوال للأعداد 2, 2, 3, 4, 4, 4, 5؟",
+    "answer_1": "2",
+    "answer_2": "3",
+    "answer_3": "4",
+    "answer_4": "5",
+    "correct_answer": "4"
+  },
+  {
+    "title": "ما احتمال ظهور الرقم 6 عند رمي حجر نرد متوازن مرة واحدة؟",
+    "answer_1": "1/3",
+    "answer_2": "1/4",
+    "answer_3": "1/6",
+    "answer_4": "1/2",
+    "correct_answer": "1/6"
+  },
+  {
+    "title": "ما قيمة 7! (7 عاملي)؟",
+    "answer_1": "720",
+    "answer_2": "5040",
+    "answer_3": "2520",
+    "answer_4": "40320",
+    "correct_answer": "5040"
+  },
+  {
+    "title": "ما قيمة 2^10 (2 أس 10)؟",
+    "answer_1": "256",
+    "answer_2": "512",
+    "answer_3": "1024",
+    "answer_4": "2048",
+    "correct_answer": "1024"
+  },
+  {
+    "title": "ما قيمة 10^6 (10 أس 6)؟",
+    "answer_1": "1,000",
+    "answer_2": "10,000",
+    "answer_3": "100,000",
+    "answer_4": "1,000,000",
+    "correct_answer": "1,000,000"
+  },
+  {
+    "title": "ما قيمة √2 (الجذر التربيعي لـ 2) تقريباً؟",
+    "answer_1": "1.414",
+    "answer_2": "1.732",
+    "answer_3": "2.236",
+    "answer_4": "1.5",
+    "correct_answer": "1.414"
+  },
+  {
+    "title": "ما قيمة √3 (الجذر التربيعي لـ 3) تقريباً؟",
+    "answer_1": "1.414",
+    "answer_2": "1.732",
+    "answer_3": "2.236",
+    "answer_4": "1.5",
+    "correct_answer": "1.732"
+  },
+  {
+    "title": "ما قيمة sin(0°)؟",
+    "answer_1": "0",
+    "answer_2": "1",
+    "answer_3": "-1",
+    "answer_4": "1/2",
+    "correct_answer": "0"
+  },
+  {
+    "title": "ما قيمة cos(180°)؟",
+    "answer_1": "0",
+    "answer_2": "1",
+    "answer_3": "-1",
+    "answer_4": "1/2",
+    "correct_answer": "-1"
+  },
+  {
+    "title": "ما قيمة i² (حيث i = √-1)؟",
+    "answer_1": "1",
+    "answer_2": "i",
+    "answer_3": "-1",
+    "answer_4": "-i",
+    "correct_answer": "-1"
+  },
+  {
+    "title": "ما هو العدد العاشر في متتالية فيبوناتشي (1, 1, 2, 3, 5, 8, ...)؟",
+    "answer_1": "34",
+    "answer_2": "55",
+    "answer_3": "89",
+    "answer_4": "21",
+    "correct_answer": "55"
+  },
+  {
+    "title": "ما مساحة سطح مكعب مساحة أحد أوجهه 9 سم²؟",
+    "answer_1": "36 سم²",
+    "answer_2": "45 سم²",
+    "answer_3": "54 سم²",
+    "answer_4": "72 سم²",
+    "correct_answer": "54 سم²"
+  },
+  {
+    "title": "ما ناتج 1/3 + 1/6؟",
+    "answer_1": "1/3",
+    "answer_2": "1/2",
+    "answer_3": "2/3",
+    "answer_4": "1/6",
+    "correct_answer": "1/2"
+  },
+  {
+    "title": "ما ناتج 3/5 × 2/3؟",
+    "answer_1": "1/5",
+    "answer_2": "2/5",
+    "answer_3": "3/5",
+    "answer_4": "6/5",
+    "correct_answer": "2/5"
+  },
+  {
+    "title": "إذا كانت زوايا مثلث هي 30° و 60°، فما قياس الزاوية الثالثة؟",
+    "answer_1": "60°",
+    "answer_2": "90°",
+    "answer_3": "100°",
+    "answer_4": "80°",
+    "correct_answer": "90°"
+  },
+  {
+    "title": "ما قيمة 90% من 90؟",
+    "answer_1": "72",
+    "answer_2": "81",
+    "answer_3": "90",
+    "answer_4": "99",
+    "correct_answer": "81"
+  },
+  {
+    "title": "ما الجذر التربيعي للعدد 81؟",
+    "answer_1": "7",
+    "answer_2": "8",
+    "answer_3": "9",
+    "answer_4": "10",
+    "correct_answer": "9"
+  },
+  {
+    "title": "ما ناتج 15 × 15؟",
+    "answer_1": "200",
+    "answer_2": "225",
+    "answer_3": "250",
+    "answer_4": "275",
+    "correct_answer": "225"
+  },
+  {
+    "title": "ما قيمة 2^8 (2 أس 8)؟",
+    "answer_1": "128",
+    "answer_2": "256",
+    "answer_3": "512",
+    "answer_4": "64",
+    "correct_answer": "256"
+  },
+  {
+    "title": "ما قيمة 5^3 (5 أس 3)؟",
+    "answer_1": "25",
+    "answer_2": "75",
+    "answer_3": "125",
+    "answer_4": "225",
+    "correct_answer": "125"
+  },
+  {
+    "title": "ما قيمة log₁₀(1000)؟",
+    "answer_1": "2",
+    "answer_2": "3",
+    "answer_3": "4",
+    "answer_4": "10",
+    "correct_answer": "3"
+  },
+  {
+    "title": "ما ناتج (a + b)²؟",
+    "answer_1": "a² + b²",
+    "answer_2": "a² + 2ab + b²",
+    "answer_3": "a² + ab + b²",
+    "answer_4": "a² - 2ab + b²",
+    "correct_answer": "a² + 2ab + b²"
+  },
+  {
+    "title": "ما ميل المستقيم y = 3x + 2؟",
+    "answer_1": "2",
+    "answer_2": "3",
+    "answer_3": "3x",
+    "answer_4": "2x",
+    "correct_answer": "3"
+  },
+  {
+    "title": "ما المقطع الصادي للمستقيم y = 2x - 5؟",
+    "answer_1": "2",
+    "answer_2": "5",
+    "answer_3": "-5",
+    "answer_4": "x",
+    "correct_answer": "-5"
+  },
+  {
+    "title": "ما قيمة 1/8 في صورة عدد عشري؟",
+    "answer_1": "0.125",
+    "answer_2": "0.25",
+    "answer_3": "0.375",
+    "answer_4": "0.5",
+    "correct_answer": "0.125"
+  },
+  {
+    "title": "ما قيمة 1/5 في صورة نسبة مئوية؟",
+    "answer_1": "10%",
+    "answer_2": "15%",
+    "answer_3": "20%",
+    "answer_4": "25%",
+    "correct_answer": "20%"
+  },
+  {
+    "title": "ما قيمة 3/8 في صورة عدد عشري؟",
+    "answer_1": "0.125",
+    "answer_2": "0.25",
+    "answer_3": "0.375",
+    "answer_4": "0.5",
+    "correct_answer": "0.375"
+  },
+  {
+    "title": "ما ناتج 5 × 10³؟",
+    "answer_1": "50",
+    "answer_2": "500",
+    "answer_3": "5000",
+    "answer_4": "50000",
+    "correct_answer": "5000"
+  },
+  {
+    "title": "ما قيمة cos(30°)؟",
+    "answer_1": "1/2",
+    "answer_2": "√2/2",
+    "answer_3": "√3/2",
+    "answer_4": "1",
+    "correct_answer": "√3/2"
+  },
+  {
+    "title": "ما قيمة 20% من 40؟",
+    "answer_1": "4",
+    "answer_2": "8",
+    "answer_3": "12",
+    "answer_4": "16",
+    "correct_answer": "8"
+  },
+  {
+    "title": "ما الجذر التكعيبي للعدد 27؟",
+    "answer_1": "2",
+    "answer_2": "3",
+    "answer_3": "4",
+    "answer_4": "9",
+    "correct_answer": "3"
+  },
+  {
+    "title": "ما قيمة ثلثي العدد 60؟",
+    "answer_1": "20",
+    "answer_2": "30",
+    "answer_3": "40",
+    "answer_4": "50",
+    "correct_answer": "40"
+  },
+  {
+    "title": "ما قيمة a⁰ (حيث a ≠ 0)؟",
+    "answer_1": "0",
+    "answer_2": "1",
+    "answer_3": "a",
+    "answer_4": "غير معرف",
+    "correct_answer": "1"
+  },
+  {
+    "title": "كم عدد أضلاع المضلع الخماسي؟",
+    "answer_1": "4",
+    "answer_2": "5",
+    "answer_3": "6",
+    "answer_4": "7",
+    "correct_answer": "5"
+  },
+  {
+    "title": "كم عدد أوجه المكعب؟",
+    "answer_1": "4",
+    "answer_2": "6",
+    "answer_3": "8",
+    "answer_4": "12",
+    "correct_answer": "6"
+  },
+  {
+    "title": "كم عدد رؤوس المكعب؟",
+    "answer_1": "4",
+    "answer_2": "6",
+    "answer_3": "8",
+    "answer_4": "12",
+    "correct_answer": "8"
+  },
+  {
+    "title": "ما قيمة 75% في صورة كسر اعتيادي؟",
+    "answer_1": "1/2",
+    "answer_2": "2/3",
+    "answer_3": "3/4",
+    "answer_4": "4/5",
+    "correct_answer": "3/4"
+  },
+  {
+    "title": "ما قيمة 0.375 في صورة كسر اعتيادي؟",
+    "answer_1": "1/4",
+    "answer_2": "1/3",
+    "answer_3": "3/8",
+    "answer_4": "2/5",
+    "correct_answer": "3/8"
+  },
+  {
+    "title": "ما ربع العدد 100؟",
+    "answer_1": "15",
+    "answer_2": "20",
+    "answer_3": "25",
+    "answer_4": "30",
+    "correct_answer": "25"
+  },
+  {
+    "title": "ما ناتج 2 × 3 × 5 × 7؟",
+    "answer_1": "180",
+    "answer_2": "210",
+    "answer_3": "240",
+    "answer_4": "270",
+    "correct_answer": "210"
+  },
+  {
+    "title": "ما القاسم المشترك الأكبر للعددين 36 و 48؟",
+    "answer_1": "6",
+    "answer_2": "8",
+    "answer_3": "12",
+    "answer_4": "24",
+    "correct_answer": "12"
+  },
+  {
+    "title": "ما المضاعف المشترك الأصغر للعددين 4 و 10؟",
+    "answer_1": "10",
+    "answer_2": "20",
+    "answer_3": "30",
+    "answer_4": "40",
+    "correct_answer": "20"
+  },
+  {
+    "title": "كم مجموع زوايا المثلث بالدرجات؟",
+    "answer_1": "90°",
+    "answer_2": "180°",
+    "answer_3": "270°",
+    "answer_4": "360°",
+    "correct_answer": "180°"
+  },
+  {
+    "title": "كم قياس الدائرة الكاملة بالدرجات؟",
+    "answer_1": "90°",
+    "answer_2": "180°",
+    "answer_3": "270°",
+    "answer_4": "360°",
+    "correct_answer": "360°"
+  },
+  {
+    "title": "ما العدد التالي في المتتابعة: 1, 4, 9, 16, 25, ...؟",
+    "answer_1": "30",
+    "answer_2": "35",
+    "answer_3": "36",
+    "answer_4": "49",
+    "correct_answer": "36"
+  },
+  {
+    "title": "ما قيمة cos(90°)؟",
+    "answer_1": "0",
+    "answer_2": "1",
+    "answer_3": "-1",
+    "answer_4": "1/2",
+    "correct_answer": "0"
+  },
+  {
+    "title": "ما هو العدد الأولي الخامس في ترتيب الأعداد الأولية؟",
+    "answer_1": "7",
+    "answer_2": "11",
+    "answer_3": "13",
+    "answer_4": "5",
+    "correct_answer": "11"
+  },
+  {
+    "title": "ما ناتج 144 ÷ 12؟",
+    "answer_1": "10",
+    "answer_2": "11",
+    "answer_3": "12",
+    "answer_4": "13",
+    "correct_answer": "12"
+  }
+]

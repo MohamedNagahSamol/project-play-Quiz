@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,37 +10,57 @@
     <link rel="stylesheet" href="obj42.css">
 </head>
 <body>
-    <div class="quiz-app">
-        <div class="quiz-header">
-            <div class="quiz-info">
-                <div class="category"><span class="label">Category</span> <span class="value">Programming</span></div>
-                <div class="score"><span class="label">Score</span> <span class="value" id="scoreDisplay">0/0</span></div>
+    <div class="quiz-app" id="quizApp">
+        <div class="category-screen" id="categoryScreen">
+            <div class="category-header">
+                <h1 class="app-title">Quiz Arena</h1>
+                <p class="app-subtitle">Choose a category to start</p>
             </div>
-            <div class="progress-track">
-                <div class="progress-bar" id="progressBar"></div>
-                <span class="progress-text" id="progressText">0 / 0</span>
+            <div class="category-grid" id="categoryGrid"></div>
+        </div>
+
+        <div class="ready-screen" id="readyScreen" style="display:none">
+            <div class="ready-card">
+                <div class="ready-icon" id="readyIcon"></div>
+                <h2 class="ready-title" id="readyTitle"></h2>
+                <p class="ready-desc" id="readyDesc"></p>
+                <button class="start-btn" id="startBtn">ابدأ المباراة</button>
+                <button class="back-btn" id="readyBackBtn">رجوع</button>
             </div>
         </div>
 
-        <div class="timers">
-            <div class="timer-item total-timer">
-                <span class="timer-label">Total</span>
-                <span class="timer-value"><span class="minutes">01</span>:<span class="seconds">59</span></span>
+        <div class="quiz-screen" id="quizScreen" style="display:none">
+            <div class="quiz-header">
+                <div class="quiz-info">
+                    <div class="category"><span class="label">Category</span> <span class="value" id="categoryLabel">Programming</span></div>
+                    <div class="score"><span class="label">Score</span> <span class="value" id="scoreDisplay">0/0</span></div>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-bar" id="progressBar"></div>
+                    <span class="progress-text" id="progressText">0 / 10</span>
+                </div>
             </div>
-            <div class="timer-item question-timer">
-                <span class="timer-label">Question</span>
-                <span class="timer-value"><span class="quizminute">00</span>:<span class="quizsecond">20</span></span>
+
+            <div class="timers">
+                <div class="timer-item total-timer">
+                    <span class="timer-label">Total</span>
+                    <span class="timer-value"><span class="minutes">01</span>:<span class="seconds">59</span></span>
+                </div>
+                <div class="timer-item question-timer">
+                    <span class="timer-label">Question</span>
+                    <span class="timer-value"><span class="quizminute">00</span>:<span class="quizsecond">20</span></span>
+                </div>
             </div>
+
+            <div class="quiz-body" id="quizBody">
+                <div class="quiz-area"></div>
+                <div class="answers-area"></div>
+            </div>
+
+            <button class="submit-btn">Submit Answer</button>
+
+            <div class="bullets" id="bullets"></div>
         </div>
-
-        <div class="quiz-body" id="quizBody">
-            <div class="quiz-area"></div>
-            <div class="answers-area"></div>
-        </div>
-
-        <button class="submit-btn">Submit Answer</button>
-
-        <div class="bullets" id="bullets"></div>
     </div>
 
     <div class="result-overlay" id="resultOverlay">
@@ -54,6 +74,7 @@
                 <div class="stat accuracy"><span class="stat-label">Accuracy</span><span class="stat-value" id="accuracyDisplay">0%</span></div>
             </div>
             <button class="play-again-btn" id="playAgainBtn">Play Again</button>
+            <button class="back-btn" id="backBtn">Change Category</button>
         </div>
     </div>
 

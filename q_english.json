@@ -1,0 +1,802 @@
+[
+  {
+    "title": "What is the past tense of 'go'?",
+    "answer_1": "goed",
+    "answer_2": "went",
+    "answer_3": "gone",
+    "answer_4": "going",
+    "correct_answer": "went"
+  },
+  {
+    "title": "Which word is a synonym for 'happy'?",
+    "answer_1": "sad",
+    "answer_2": "angry",
+    "answer_3": "joyful",
+    "answer_4": "tired",
+    "correct_answer": "joyful"
+  },
+  {
+    "title": "How many letters are in the English alphabet?",
+    "answer_1": "24",
+    "answer_2": "25",
+    "answer_3": "26",
+    "answer_4": "27",
+    "correct_answer": "26"
+  },
+  {
+    "title": "What is the plural of 'child'?",
+    "answer_1": "childs",
+    "answer_2": "children",
+    "answer_3": "childes",
+    "answer_4": "children",
+    "correct_answer": "children"
+  },
+  {
+    "title": "Which sentence is grammatically correct?",
+    "answer_1": "He go to school",
+    "answer_2": "He goes to school",
+    "answer_3": "He going to school",
+    "answer_4": "He to go school",
+    "correct_answer": "He goes to school"
+  },
+  {
+    "title": "What is the opposite of 'big'?",
+    "answer_1": "large",
+    "answer_2": "small",
+    "answer_3": "tall",
+    "answer_4": "wide",
+    "correct_answer": "small"
+  },
+  {
+    "title": "Which part of speech describes a noun?",
+    "answer_1": "verb",
+    "answer_2": "adjective",
+    "answer_3": "adverb",
+    "answer_4": "pronoun",
+    "correct_answer": "adjective"
+  },
+  {
+    "title": "Choose the correct spelling:",
+    "answer_1": "recieve",
+    "answer_2": "receive",
+    "answer_3": "receeve",
+    "answer_4": "receave",
+    "correct_answer": "receive"
+  },
+  {
+    "title": "What is the comparative form of 'good'?",
+    "answer_1": "gooder",
+    "answer_2": "better",
+    "answer_3": "best",
+    "answer_4": "more good",
+    "correct_answer": "better"
+  },
+  {
+    "title": "'I ___ a student.' Choose the correct verb:",
+    "answer_1": "is",
+    "answer_2": "are",
+    "answer_3": "am",
+    "answer_4": "be",
+    "correct_answer": "am"
+  },
+  {
+    "title": "Which word is a preposition?",
+    "answer_1": "run",
+    "answer_2": "under",
+    "answer_3": "beautiful",
+    "answer_4": "slowly",
+    "correct_answer": "under"
+  },
+  {
+    "title": "What is the past participle of 'eat'?",
+    "answer_1": "ate",
+    "answer_2": "eaten",
+    "answer_3": "eating",
+    "answer_4": "eats",
+    "correct_answer": "eaten"
+  },
+  {
+    "title": "Which is a complete sentence?",
+    "answer_1": "Running fast",
+    "answer_2": "The dog runs fast",
+    "answer_3": "The dog",
+    "answer_4": "Fast running dog",
+    "correct_answer": "The dog runs fast"
+  },
+  {
+    "title": "What does the idiom 'break the ice' mean?",
+    "answer_1": "to break ice physically",
+    "answer_2": "to start a conversation",
+    "answer_3": "to feel cold",
+    "answer_4": "to end a relationship",
+    "correct_answer": "to start a conversation"
+  },
+  {
+    "title": "Which is a collective noun?",
+    "answer_1": "dog",
+    "answer_2": "team",
+    "answer_3": "water",
+    "answer_4": "happiness",
+    "correct_answer": "team"
+  },
+  {
+    "title": "What is the superlative form of 'tall'?",
+    "answer_1": "taller",
+    "answer_2": "tallest",
+    "answer_3": "most tall",
+    "answer_4": "more tall",
+    "correct_answer": "tallest"
+  },
+  {
+    "title": "Which tense is used for habitual actions?",
+    "answer_1": "past simple",
+    "answer_2": "present simple",
+    "answer_3": "future simple",
+    "answer_4": "present continuous",
+    "correct_answer": "present simple"
+  },
+  {
+    "title": "What is a noun?",
+    "answer_1": "an action word",
+    "answer_2": "a describing word",
+    "answer_3": "a person, place, or thing",
+    "answer_4": "a connecting word",
+    "correct_answer": "a person, place, or thing"
+  },
+  {
+    "title": "Which sentence uses the correct punctuation?",
+    "answer_1": "hello how are you",
+    "answer_2": "Hello, how are you?",
+    "answer_3": "Hello how are you?",
+    "answer_4": "hello, how are you",
+    "correct_answer": "Hello, how are you?"
+  },
+  {
+    "title": "What is an antonym of 'hot'?",
+    "answer_1": "warm",
+    "answer_2": "cold",
+    "answer_3": "cool",
+    "answer_4": "mild",
+    "correct_answer": "cold"
+  },
+  {
+    "title": "Which word is a homophone for 'there'?",
+    "answer_1": "Their",
+    "answer_2": "Here",
+    "answer_3": "Where",
+    "answer_4": "Hear",
+    "correct_answer": "Their"
+  },
+  {
+    "title": "What is the past tense of 'sing'?",
+    "answer_1": "singed",
+    "answer_2": "sang",
+    "answer_3": "sung",
+    "answer_4": "sanged",
+    "correct_answer": "sang"
+  },
+  {
+    "title": "Which sentence contains a compound subject?",
+    "answer_1": "The dog barked loudly.",
+    "answer_2": "The dog and the cat played.",
+    "answer_3": "The dog played with the cat.",
+    "answer_4": "The dog barked and played.",
+    "correct_answer": "The dog and the cat played."
+  },
+  {
+    "title": "What punctuation mark is used to form a contraction?",
+    "answer_1": "comma",
+    "answer_2": "apostrophe",
+    "answer_3": "semicolon",
+    "answer_4": "period",
+    "correct_answer": "apostrophe"
+  },
+  {
+    "title": "What is the plural of 'mouse' (the small animal)?",
+    "answer_1": "mouses",
+    "answer_2": "mice",
+    "answer_3": "mices",
+    "answer_4": "mouse",
+    "correct_answer": "mice"
+  },
+  {
+    "title": "Which word is a coordinating conjunction?",
+    "answer_1": "however",
+    "answer_2": "and",
+    "answer_3": "because",
+    "answer_4": "although",
+    "correct_answer": "and"
+  },
+  {
+    "title": "What literary device compares two unlike things using 'like' or 'as'?",
+    "answer_1": "metaphor",
+    "answer_2": "simile",
+    "answer_3": "hyperbole",
+    "answer_4": "personification",
+    "correct_answer": "simile"
+  },
+  {
+    "title": "Who wrote 'Romeo and Juliet'?",
+    "answer_1": "Charles Dickens",
+    "answer_2": "William Shakespeare",
+    "answer_3": "Jane Austen",
+    "answer_4": "Mark Twain",
+    "correct_answer": "William Shakespeare"
+  },
+  {
+    "title": "Choose the correct spelling:",
+    "answer_1": "embarass",
+    "answer_2": "embaress",
+    "answer_3": "embarrass",
+    "answer_4": "embarasse",
+    "correct_answer": "embarrass"
+  },
+  {
+    "title": "Which tense is used in 'She had already left'?",
+    "answer_1": "past simple",
+    "answer_2": "past perfect",
+    "answer_3": "present perfect",
+    "answer_4": "past continuous",
+    "correct_answer": "past perfect"
+  },
+  {
+    "title": "Which word is an adverb?",
+    "answer_1": "quickly",
+    "answer_2": "quick",
+    "answer_3": "quicken",
+    "answer_4": "quickness",
+    "correct_answer": "quickly"
+  },
+  {
+    "title": "What is a first-person singular pronoun?",
+    "answer_1": "he",
+    "answer_2": "they",
+    "answer_3": "I",
+    "answer_4": "we",
+    "correct_answer": "I"
+  },
+  {
+    "title": "What is the past tense of 'swim'?",
+    "answer_1": "swimmed",
+    "answer_2": "swam",
+    "answer_3": "swum",
+    "answer_4": "swamed",
+    "correct_answer": "swam"
+  },
+  {
+    "title": "Who wrote 'Pride and Prejudice'?",
+    "answer_1": "Charlotte Brontë",
+    "answer_2": "Jane Austen",
+    "answer_3": "Emily Brontë",
+    "answer_4": "George Eliot",
+    "correct_answer": "Jane Austen"
+  },
+  {
+    "title": "What is a metaphor?",
+    "answer_1": "a comparison using 'like' or 'as'",
+    "answer_2": "a direct comparison without 'like' or 'as'",
+    "answer_3": "an extreme exaggeration",
+    "answer_4": "giving human qualities to objects",
+    "correct_answer": "a direct comparison without 'like' or 'as'"
+  },
+  {
+    "title": "Which word means 'to suggest without stating directly'?",
+    "answer_1": "imply",
+    "answer_2": "infer",
+    "answer_3": "refer",
+    "answer_4": "confer",
+    "correct_answer": "imply"
+  },
+  {
+    "title": "What is the plural of 'goose'?",
+    "answer_1": "gooses",
+    "answer_2": "geese",
+    "answer_3": "geeses",
+    "answer_4": "goos",
+    "correct_answer": "geese"
+  },
+  {
+    "title": "Which sentence follows correct subject-verb agreement?",
+    "answer_1": "He run fast.",
+    "answer_2": "She runs fast.",
+    "answer_3": "They runs fast.",
+    "answer_4": "We runs fast.",
+    "correct_answer": "She runs fast."
+  },
+  {
+    "title": "What does the idiom 'barking up the wrong tree' mean?",
+    "answer_1": "a dog making noise",
+    "answer_2": "pursuing a mistaken course",
+    "answer_3": "climbing a dangerous tree",
+    "answer_4": "making pointless noise",
+    "correct_answer": "pursuing a mistaken course"
+  },
+  {
+    "title": "Who wrote 'Nineteen Eighty-Four'?",
+    "answer_1": "Aldous Huxley",
+    "answer_2": "George Orwell",
+    "answer_3": "Ray Bradbury",
+    "answer_4": "H.G. Wells",
+    "correct_answer": "George Orwell"
+  },
+  {
+    "title": "What does the prefix 'un-' typically mean?",
+    "answer_1": "again",
+    "answer_2": "before",
+    "answer_3": "not or opposite of",
+    "answer_4": "under",
+    "correct_answer": "not or opposite of"
+  },
+  {
+    "title": "Which is a proper noun?",
+    "answer_1": "city",
+    "answer_2": "London",
+    "answer_3": "river",
+    "answer_4": "mountain",
+    "correct_answer": "London"
+  },
+  {
+    "title": "Which tense is 'They will have finished'?",
+    "answer_1": "future simple",
+    "answer_2": "future continuous",
+    "answer_3": "future perfect",
+    "answer_4": "future perfect continuous",
+    "correct_answer": "future perfect"
+  },
+  {
+    "title": "Which punctuation mark shows possession?",
+    "answer_1": "comma",
+    "answer_2": "apostrophe",
+    "answer_3": "hyphen",
+    "answer_4": "colon",
+    "correct_answer": "apostrophe"
+  },
+  {
+    "title": "Who wrote 'Great Expectations'?",
+    "answer_1": "Charles Dickens",
+    "answer_2": "William Shakespeare",
+    "answer_3": "Jane Austen",
+    "answer_4": "Thomas Hardy",
+    "correct_answer": "Charles Dickens"
+  },
+  {
+    "title": "Choose the correct spelling:",
+    "answer_1": "necessary",
+    "answer_2": "neccessary",
+    "answer_3": "necessery",
+    "answer_4": "necessarry",
+    "correct_answer": "necessary"
+  },
+  {
+    "title": "What is an oxymoron?",
+    "answer_1": "a word that sounds like its meaning",
+    "answer_2": "two contradictory terms used together",
+    "answer_3": "a repeated consonant sound",
+    "answer_4": "a long narrative poem",
+    "correct_answer": "two contradictory terms used together"
+  },
+  {
+    "title": "Which is a reflexive pronoun?",
+    "answer_1": "myself",
+    "answer_2": "mine",
+    "answer_3": "me",
+    "answer_4": "my",
+    "correct_answer": "myself"
+  },
+  {
+    "title": "What does 'bite the bullet' mean?",
+    "answer_1": "to eat quickly",
+    "answer_2": "to endure something painful",
+    "answer_3": "to attack fiercely",
+    "answer_4": "to shoot a weapon",
+    "correct_answer": "to endure something painful"
+  },
+  {
+    "title": "Who wrote 'The Great Gatsby'?",
+    "answer_1": "Ernest Hemingway",
+    "answer_2": "F. Scott Fitzgerald",
+    "answer_3": "John Steinbeck",
+    "answer_4": "William Faulkner",
+    "correct_answer": "F. Scott Fitzgerald"
+  },
+  {
+    "title": "What is a palindrome?",
+    "answer_1": "a word that sounds like another word",
+    "answer_2": "a word spelled the same forwards and backwards",
+    "answer_3": "a word with multiple meanings",
+    "answer_4": "a word with opposite meanings",
+    "correct_answer": "a word spelled the same forwards and backwards"
+  },
+  {
+    "title": "In 'She ran quickly,' what part of speech is 'quickly'?",
+    "answer_1": "adjective",
+    "answer_2": "adverb",
+    "answer_3": "verb",
+    "answer_4": "noun",
+    "correct_answer": "adverb"
+  },
+  {
+    "title": "What is the past tense of 'lie' (to recline)?",
+    "answer_1": "lied",
+    "answer_2": "lay",
+    "answer_3": "lain",
+    "answer_4": "lying",
+    "correct_answer": "lay"
+  },
+  {
+    "title": "How many lines are in a sonnet?",
+    "answer_1": "10",
+    "answer_2": "12",
+    "answer_3": "14",
+    "answer_4": "16",
+    "correct_answer": "14"
+  },
+  {
+    "title": "Who wrote 'Moby-Dick'?",
+    "answer_1": "Nathaniel Hawthorne",
+    "answer_2": "Herman Melville",
+    "answer_3": "Edgar Allan Poe",
+    "answer_4": "Walt Whitman",
+    "correct_answer": "Herman Melville"
+  },
+  {
+    "title": "Which is correct when referring to countable nouns?",
+    "answer_1": "less apples",
+    "answer_2": "fewer apples",
+    "answer_3": "lesser apples",
+    "answer_4": "least apples",
+    "correct_answer": "fewer apples"
+  },
+  {
+    "title": "What is alliteration?",
+    "answer_1": "repeating vowel sounds",
+    "answer_2": "repeating initial consonant sounds",
+    "answer_3": "repeating ending sounds",
+    "answer_4": "repeating entire words",
+    "correct_answer": "repeating initial consonant sounds"
+  },
+  {
+    "title": "What does 'once in a blue moon' mean?",
+    "answer_1": "every month",
+    "answer_2": "very rarely",
+    "answer_3": "every week",
+    "answer_4": "very often",
+    "correct_answer": "very rarely"
+  },
+  {
+    "title": "Who wrote 'War and Peace'?",
+    "answer_1": "Fyodor Dostoevsky",
+    "answer_2": "Leo Tolstoy",
+    "answer_3": "Anton Chekhov",
+    "answer_4": "Ivan Turgenev",
+    "correct_answer": "Leo Tolstoy"
+  },
+  {
+    "title": "What is the suffix in 'happiness'?",
+    "answer_1": "hap",
+    "answer_2": "appi",
+    "answer_3": "ness",
+    "answer_4": "ss",
+    "correct_answer": "ness"
+  },
+  {
+    "title": "Which is a complex sentence?",
+    "answer_1": "I went home.",
+    "answer_2": "I went home, and I ate dinner.",
+    "answer_3": "I went home because I was tired.",
+    "answer_4": "I went home and ate dinner.",
+    "correct_answer": "I went home because I was tired."
+  },
+  {
+    "title": "What is hyperbole?",
+    "answer_1": "a comparison using like or as",
+    "answer_2": "an extreme exaggeration",
+    "answer_3": "giving human qualities to objects",
+    "answer_4": "a repeated sound pattern",
+    "correct_answer": "an extreme exaggeration"
+  },
+  {
+    "title": "Who wrote 'To Kill a Mockingbird'?",
+    "answer_1": "Harper Lee",
+    "answer_2": "Truman Capote",
+    "answer_3": "John Steinbeck",
+    "answer_4": "William Faulkner",
+    "correct_answer": "Harper Lee"
+  },
+  {
+    "title": "Choose the correct spelling:",
+    "answer_1": "accomodate",
+    "answer_2": "accommodate",
+    "answer_3": "acomodate",
+    "answer_4": "accomadate",
+    "correct_answer": "accommodate"
+  },
+  {
+    "title": "What is the past participle of 'write'?",
+    "answer_1": "wrote",
+    "answer_2": "written",
+    "answer_3": "writing",
+    "answer_4": "writes",
+    "correct_answer": "written"
+  },
+  {
+    "title": "What is a euphemism?",
+    "answer_1": "a harsh, direct expression",
+    "answer_2": "a mild phrase substituted for an offensive one",
+    "answer_3": "a phrase that means the opposite",
+    "answer_4": "a play on words",
+    "correct_answer": "a mild phrase substituted for an offensive one"
+  },
+  {
+    "title": "Who wrote 'The Catcher in the Rye'?",
+    "answer_1": "J.D. Salinger",
+    "answer_2": "Ernest Hemingway",
+    "answer_3": "F. Scott Fitzgerald",
+    "answer_4": "Kurt Vonnegut",
+    "correct_answer": "J.D. Salinger"
+  },
+  {
+    "title": "What does the suffix '-less' mean?",
+    "answer_1": "full of",
+    "answer_2": "without",
+    "answer_3": "able to",
+    "answer_4": "relating to",
+    "correct_answer": "without"
+  },
+  {
+    "title": "Which sentence avoids a dangling modifier?",
+    "answer_1": "Walking to school, the bus passed me.",
+    "answer_2": "Walking to school, I saw the bus pass me.",
+    "answer_3": "Walking to school, the bus was seen.",
+    "answer_4": "Walking to school, the bus passed.",
+    "correct_answer": "Walking to school, I saw the bus pass me."
+  },
+  {
+    "title": "What is the past tense of 'teach'?",
+    "answer_1": "teached",
+    "answer_2": "taught",
+    "answer_3": "teacht",
+    "answer_4": "tought",
+    "correct_answer": "taught"
+  },
+  {
+    "title": "Who wrote 'Wuthering Heights'?",
+    "answer_1": "Charlotte Brontë",
+    "answer_2": "Emily Brontë",
+    "answer_3": "Anne Brontë",
+    "answer_4": "Jane Austen",
+    "correct_answer": "Emily Brontë"
+  },
+  {
+    "title": "What is onomatopoeia?",
+    "answer_1": "a word that imitates a sound",
+    "answer_2": "a word with multiple meanings",
+    "answer_3": "a word that sounds like another",
+    "answer_4": "a word with no vowels",
+    "correct_answer": "a word that imitates a sound"
+  },
+  {
+    "title": "What does 'let the cat out of the bag' mean?",
+    "answer_1": "set an animal free",
+    "answer_2": "reveal a secret",
+    "answer_3": "make a mess",
+    "answer_4": "create a distraction",
+    "correct_answer": "reveal a secret"
+  },
+  {
+    "title": "Who wrote 'The Picture of Dorian Gray'?",
+    "answer_1": "Oscar Wilde",
+    "answer_2": "Bram Stoker",
+    "answer_3": "Mary Shelley",
+    "answer_4": "Robert Louis Stevenson",
+    "correct_answer": "Oscar Wilde"
+  },
+  {
+    "title": "What is the prefix in 'unbelievable'?",
+    "answer_1": "able",
+    "answer_2": "un",
+    "answer_3": "believe",
+    "answer_4": "ble",
+    "correct_answer": "un"
+  },
+  {
+    "title": "Which word is an interjection?",
+    "answer_1": "and",
+    "answer_2": "wow",
+    "answer_3": "under",
+    "answer_4": "slowly",
+    "correct_answer": "wow"
+  },
+  {
+    "title": "What is a synonym for 'ubiquitous'?",
+    "answer_1": "rare",
+    "answer_2": "unique",
+    "answer_3": "everywhere",
+    "answer_4": "hidden",
+    "correct_answer": "everywhere"
+  },
+  {
+    "title": "Who wrote 'The Odyssey'?",
+    "answer_1": "Homer",
+    "answer_2": "Virgil",
+    "answer_3": "Sophocles",
+    "answer_4": "Plato",
+    "correct_answer": "Homer"
+  },
+  {
+    "title": "Which word is a verb?",
+    "answer_1": "beautiful",
+    "answer_2": "discover",
+    "answer_3": "happiness",
+    "answer_4": "quickly",
+    "correct_answer": "discover"
+  },
+  {
+    "title": "Which sentence uses a semicolon correctly?",
+    "answer_1": "I went to the store; and bought milk.",
+    "answer_2": "I went to the store; I bought milk.",
+    "answer_3": "I went; to the store.",
+    "answer_4": "I went to the; store.",
+    "correct_answer": "I went to the store; I bought milk."
+  },
+  {
+    "title": "What is a gerund?",
+    "answer_1": "a verb used as a noun ending in -ing",
+    "answer_2": "a verb used as an adjective",
+    "answer_3": "a past tense verb",
+    "answer_4": "a helping verb",
+    "correct_answer": "a verb used as a noun ending in -ing"
+  },
+  {
+    "title": "Who wrote 'Jane Eyre'?",
+    "answer_1": "Emily Brontë",
+    "answer_2": "Charlotte Brontë",
+    "answer_3": "Anne Brontë",
+    "answer_4": "Jane Austen",
+    "correct_answer": "Charlotte Brontë"
+  },
+  {
+    "title": "What does 'fortuitous' mean?",
+    "answer_1": "fortunate",
+    "answer_2": "occurring by chance",
+    "answer_3": "deliberate",
+    "answer_4": "courageous",
+    "correct_answer": "occurring by chance"
+  },
+  {
+    "title": "Who wrote 'Hamlet'?",
+    "answer_1": "Christopher Marlowe",
+    "answer_2": "William Shakespeare",
+    "answer_3": "Ben Jonson",
+    "answer_4": "John Milton",
+    "correct_answer": "William Shakespeare"
+  },
+  {
+    "title": "Which relative pronoun is used as a subject for people?",
+    "answer_1": "which",
+    "answer_2": "who",
+    "answer_3": "whom",
+    "answer_4": "whose",
+    "correct_answer": "who"
+  },
+  {
+    "title": "What is a dependent clause?",
+    "answer_1": "a group of words that can stand alone as a sentence",
+    "answer_2": "a group of words that cannot stand alone as a sentence",
+    "answer_3": "a single word expressing action",
+    "answer_4": "a phrase without a verb",
+    "correct_answer": "a group of words that cannot stand alone as a sentence"
+  },
+  {
+    "title": "Who wrote 'The Lord of the Rings'?",
+    "answer_1": "C.S. Lewis",
+    "answer_2": "J.R.R. Tolkien",
+    "answer_3": "J.K. Rowling",
+    "answer_4": "George R.R. Martin",
+    "correct_answer": "J.R.R. Tolkien"
+  },
+  {
+    "title": "What is a synonym for 'nonplussed'?",
+    "answer_1": "unimpressed",
+    "answer_2": "confused",
+    "answer_3": "calm",
+    "answer_4": "determined",
+    "correct_answer": "confused"
+  },
+  {
+    "title": "What is an appositive?",
+    "answer_1": "a word that modifies a verb",
+    "answer_2": "a noun or noun phrase that renames another noun",
+    "answer_3": "a type of conjunction",
+    "answer_4": "a punctuation mark",
+    "correct_answer": "a noun or noun phrase that renames another noun"
+  },
+  {
+    "title": "Who wrote 'Adventures of Huckleberry Finn'?",
+    "answer_1": "Mark Twain",
+    "answer_2": "Herman Melville",
+    "answer_3": "Nathaniel Hawthorne",
+    "answer_4": "Edgar Allan Poe",
+    "correct_answer": "Mark Twain"
+  },
+  {
+    "title": "Which sentence uses the subjunctive mood?",
+    "answer_1": "If I was you, I would go.",
+    "answer_2": "If I were you, I would go.",
+    "answer_3": "If I am you, I go.",
+    "answer_4": "If I be you, I go.",
+    "correct_answer": "If I were you, I would go."
+  },
+  {
+    "title": "What does 'a chip on your shoulder' mean?",
+    "answer_1": "feeling proud",
+    "answer_2": "holding a grudge",
+    "answer_3": "feeling tired",
+    "answer_4": "being hungry",
+    "correct_answer": "holding a grudge"
+  },
+  {
+    "title": "What is a participle?",
+    "answer_1": "a noun formed from a verb",
+    "answer_2": "a verb form used as an adjective or to form tenses",
+    "answer_3": "a type of conjunction",
+    "answer_4": "a punctuation mark",
+    "correct_answer": "a verb form used as an adjective or to form tenses"
+  },
+  {
+    "title": "Who wrote 'One Hundred Years of Solitude'?",
+    "answer_1": "Pablo Neruda",
+    "answer_2": "Gabriel García Márquez",
+    "answer_3": "Jorge Luis Borges",
+    "answer_4": "Mario Vargas Llosa",
+    "correct_answer": "Gabriel García Márquez"
+  },
+  {
+    "title": "Which sentence uses a colon correctly?",
+    "answer_1": "I bought: milk, eggs, and bread.",
+    "answer_2": "I bought the following: milk, eggs, and bread.",
+    "answer_3": "I bought milk: and eggs.",
+    "answer_4": "I bought: milk, eggs and bread.",
+    "correct_answer": "I bought the following: milk, eggs, and bread."
+  },
+  {
+    "title": "What is the plural of 'phenomenon'?",
+    "answer_1": "phenomenons",
+    "answer_2": "phenomena",
+    "answer_3": "phenomenae",
+    "answer_4": "phenomenon",
+    "correct_answer": "phenomena"
+  },
+  {
+    "title": "Which word is a demonstrative pronoun?",
+    "answer_1": "who",
+    "answer_2": "this",
+    "answer_3": "somebody",
+    "answer_4": "any",
+    "correct_answer": "this"
+  },
+  {
+    "title": "Who wrote 'The Waste Land'?",
+    "answer_1": "W.B. Yeats",
+    "answer_2": "T.S. Eliot",
+    "answer_3": "Ezra Pound",
+    "answer_4": "Robert Frost",
+    "correct_answer": "T.S. Eliot"
+  },
+  {
+    "title": "What is an independent clause?",
+    "answer_1": "a group of words without a verb",
+    "answer_2": "a group of words that can stand alone as a sentence",
+    "answer_3": "a phrase beginning with a conjunction",
+    "answer_4": "a single adjective",
+    "correct_answer": "a group of words that can stand alone as a sentence"
+  },
+  {
+    "title": "Which sentence contains a transitive verb?",
+    "answer_1": "She sleeps.",
+    "answer_2": "She reads a book.",
+    "answer_3": "She arrives.",
+    "answer_4": "She laughs.",
+    "correct_answer": "She reads a book."
+  }
+]
